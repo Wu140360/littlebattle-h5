@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+	<entry level="101" name="Battle  1" basepic="1" content="War start here, and strategy was simple to operate."/>
+	<entry level="102" name="Battle  2" basepic="1" content="Attack is the best defensive tactics."/>
+    <entry level="103" name="Battle  3" basepic="1" content="Concentrate soldiers and attack on the critical or weak point."/>
+	<entry level="104" name="Battle  4" basepic="1" content="Go around maybe better than crash head-on"/>
+	<entry level="105" name="Battle  5" basepic="1" content="It is a opportunity, when the enemy left their building."/>
+	<entry level="106" name="Battle  6" basepic="1" content="Occupy the space quickly, destroy tower needed more soldiers."/>
+	<entry level="107" name="Battle  7" basepic="3" content="To watch and wait for opportunity, rather than attack first."/>
+	<entry level="108" name="Battle  8" basepic="2" content="Hurry up to find your ally, use tower to protect yourself."/>
+	<entry level="109" name="Battle  9" basepic="2" content="Let's have a rest."/>
+    <entry level="110" name="Battle 10" basepic="1" content="First time, you need thinking your tactics from a global sight."/>
+	<entry level="111" name="Battle 11" basepic="2" content="No barrack no fighting, protect or attack in time."/>
+	<entry level="112" name="Battle 12" basepic="2" content="It's another wild war, you have to understand the enemy's action."/>
+	<entry level="113" name="Battle 13" basepic="2" content="It is critical thing when you destroy the wall in the way."/>
+	<entry level="114" name="Battle 14" basepic="3" content="That is a stalemated battle, striving hard for each stronghold. "/>
+	<entry level="115" name="Battle 15" basepic="1" content="Expanding rate depend on the proportion of your farm to barrack."/>
+	<entry level="116" name="Battle 16" basepic="3" content="I won't say to sell is key point, it is still a hot battle."/>
+	<entry level="117" name="Battle 17" basepic="2" content="How can you win the battle before your food run out."/>
+	<entry level="118" name="Battle 18" basepic="2" content="The enemies allied, we must have enough food to defeat them."/>
+	<entry level="119" name="Battle 19" basepic="2" content="It's a survival test, remember to attack their command stronghold."/>
+	<entry level="120" name="Battle 20" basepic="5" content="The enemy seems to be strong and much more, divide and kill them."/>
+	<entry level="121" name="Battle 21" basepic="5" content="You have to occupy more ahead while preventing enemies nearby."/>
+	<entry level="122" name="Battle 22" basepic="5" content="Three-party infighting again, but must be more alert more powerful."/>
+	<entry level="123" name="Battle 23" basepic="1" content="The enemy developed more powerful tower, to be careful."/>
+	<entry level="124" name="Battle 24" basepic="5" content="You must be good at defending while attacking."/>
+	<entry level="125" name="Battle 25" basepic="1" content="Defend or attack? where are you stationing at?"/>
+	<entry level="126" name="Battle 26" basepic="5" content="This melee, we must occupy more,not just wait for opportunity."/>
+	<entry level="127" name="Battle 27" basepic="1" content="2V2 Battle, the key is to help your ally in time."/>
+	<entry level="128" name="Battle 28" basepic="1" content="The enemy left was tenacious, wipe them out without mercy."/>
+	<entry level="129" name="Battle 29" basepic="3" content="Wipe out the enemy's allies before the general assault."/>
+	<entry level="130" name="Battle 30" basepic="4" content="Now, it's time to erupt the large scale fighting for our victory."/>
+</Root>
+
+

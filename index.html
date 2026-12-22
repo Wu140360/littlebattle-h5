@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>小小战役 · H5</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="full-screen" content="yes"/>
+    <meta name="screen-orientation" content="landscape"/>
+    <meta name="x5-fullscreen" content="true"/>
+    <meta name="360-fullscreen" content="true"/>
+    <meta name="x5-orientation" content="landscape"/>
+    <link rel="icon" href="assets/gui/uiwork/logo.png"/>
+    <style>
+        html, body {
+            margin: 0; padding: 0; width: 100%; height: 100%;
+            background: #12080a; overflow: hidden;
+            -moz-user-select: none; -webkit-user-select: none; -ms-user-select: none;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        }
+        #gameCanvas { display: block; margin: 0 auto; }
+        #boot-tip {
+            position: absolute; left: 0; right: 0; bottom: 12%;
+            text-align: center; color: #f3d9a4; font-size: 14px; letter-spacing: 2px;
+            pointer-events: none; text-shadow: 0 1px 3px #000;
+        }
+    </style>
+</head>
+<body>
+<canvas id="gameCanvas" width="960" height="640"></canvas>
+<div id="boot-tip">正在加载战场…</div>
+<script src="cocos2d.js"></script>
+</body>
+</html>

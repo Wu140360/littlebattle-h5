@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+	<achievement uid="10" desc="Destroy %d farms." star1="10" star2="25" star3="75" stone1="10" stone2="20" stone3="40"/>
+	<achievement uid="20" desc="Destroy %d barracks." star1="10" star2="25" star3="75" stone1="10" stone2="20" stone3="40"/>
+	<achievement uid="30" desc="Destroy %d towers." star1="10" star2="25" star3="75" stone1="15" stone2="30" stone3="60"/>
+
+	<achievement uid="40" desc="Upgrade farm to level %d ." star1="5" star2="10" star3="15" stone1="5" stone2="10" stone3="20" />
+	<achievement uid="50" desc="Upgrade barrack to level %d ." star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="60" desc="Upgrade tower to level %d ." star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="70" desc="Upgrade all building to level %d ." star1="5" star2="10" star3="15" stone1="30" stone2="90" stone3="180" />
+	
+	<achievement uid="80" desc="Upgrade warrior to level %d ." star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="90" desc="Upgrade archer to level %d ." star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="100" desc="Upgrade giant to level %d ." star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="110" desc="Upgrade all soldiers to level %d ." star1="5" star2="10" star3="15" stone1="30" stone2="90" stone3="180" />
+	
+	<achievement uid="120" desc="Win the Battle %d ." star1="10" star2="20" star3="25" stone1="10" stone2="100" stone3="300" />
+	<achievement uid="130" desc="Collect %d stars from the battles ." star1="35" star2="65" star3="85" stone1="15" stone2="200" stone3="600" />
+	<achievement uid="140" desc="The sum of battles which win 3 stars up to %d ." star1="15" star2="25" star3="30" stone1="100" stone2="300" stone3="800" />
+	<achievement uid="150" desc="Complete the 'hard' battles from 1 to %d ." star1="10" star2="20" star3="27" stone1="150" stone2="400" stone3="1000" />
+	<achievement uid="160" desc="Your soldiers in a sigle battle sum up to %d ." star1="80" star2="110" star3="140" stone1="10" stone2="30" stone3="90" />
+	<achievement uid="170" desc="Kill %d enemies in a single battle ." star1="100" star2="140" star3="180" stone1="20" stone2="60" stone3="180" />
+	<achievement uid="180" desc="Win %d gems in a single battle ." star1="20" star2="35" star3="45" stone1="40" stone2="120" stone3="360" />
+</Root>

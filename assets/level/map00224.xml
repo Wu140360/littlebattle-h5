@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+<LevelEditor width="2880" height="960" food="100" limit="10" time="780" best_time="480" bgm="sound/back_snow" r="233" g="237" b="235">
+	<entry id="1" x="2581" y="496" type="5" master="0" level="1" curhp="6525" maxhp="6525" energy="80" strength="80" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="8" len="9"/>
+		<path id="20" len="10"/>
+		<path id="23" len="9"/>
+	</entry>
+	<entry id="2" x="335" y="487" type="5" master="1" level="1" curhp="6525" maxhp="6525" energy="100" strength="100" vigour="100" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="3" len="9"/>
+		<path id="18" len="10"/>
+		<path id="19" len="9"/>
+	</entry>
+	<entry id="3" x="592" y="494" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="60" strength="75" vigour="76" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="2" len="9"/>
+		<path id="4" len="9"/>
+		<path id="12" len="12"/>
+		<path id="13" len="12"/>
+	</entry>
+	<entry id="4" x="851" y="494" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="45" strength="80" vigour="45" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="3" len="9"/>
+		<path id="10" len="15"/>
+		<path id="11" len="13"/>
+	</entry>
+	<entry id="5" x="1134" y="497" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="65" strength="76" vigour="75" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="9" len="11"/>
+		<path id="10" len="14"/>
+		<path id="11" len="14"/>
+	</entry>
+	<entry id="6" x="1779" y="497" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="65" strength="76" vigour="75" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="9" len="11"/>
+		<path id="14" len="15"/>
+		<path id="15" len="13"/>
+	</entry>
+	<entry id="7" x="2064" y="494" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="45" strength="80" vigour="45" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="8" len="9"/>
+		<path id="14" len="14"/>
+		<path id="15" len="14"/>
+	</entry>
+	<entry id="8" x="2318" y="499" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="60" strength="75" vigour="76" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="1" len="9"/>
+		<path id="7" len="9"/>
+		<path id="21" len="12"/>
+		<path id="22" len="12"/>
+	</entry>
+	<entry id="9" x="1459" y="493" type="5" master="2" level="1" curhp="6525" maxhp="6525" energy="80" strength="80" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="5" hero_level_1="8" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="5" len="11"/>
+		<path id="6" len="11"/>
+		<path id="16" len="10"/>
+		<path id="17" len="9"/>
+	</entry>
+	<entry id="10" x="1006" y="782" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="35" strength="60" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="4" len="15"/>
+		<path id="5" len="14"/>
+	</entry>
+	<entry id="11" x="975" y="242" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="80" strength="60" vigour="35" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="4" len="13"/>
+		<path id="5" len="14"/>
+	</entry>
+	<entry id="12" x="592" y="844" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="60" strength="50" vigour="70" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="3" len="12"/>
+	</entry>
+	<entry id="13" x="587" y="140" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="45" strength="45" vigour="70" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="3" len="12"/>
+	</entry>
+	<entry id="14" x="1936" y="784" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="35" strength="60" vigour="85" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="6" len="15"/>
+		<path id="7" len="14"/>
+	</entry>
+	<entry id="15" x="1902" y="237" type="1" master="999" level="10" curhp="1800" maxhp="1800" energy="80" strength="60" vigour="35" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="6" len="13"/>
+		<path id="7" len="14"/>
+	</entry>
+	<entry id="16" x="1464" y="785" type="2" master="2" level="10" curhp="1800" maxhp="1800" energy="35" strength="50" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="9" len="10"/>
+	</entry>
+	<entry id="17" x="1455" y="237" type="4" master="2" level="10" curhp="1800" maxhp="1800" energy="50" strength="70" vigour="75" occupy="10" soldier_max="500" soldier_num_1="5" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="9" len="9"/>
+	</entry>
+	<entry id="18" x="335" y="775" type="4" master="1" level="10" curhp="1800" maxhp="1800" energy="80" strength="70" vigour="60" occupy="10" soldier_max="500" soldier_num_1="5" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="6" hero_level_1="8" hero_ai_1="2" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="2" len="10"/>
+	</entry>
+	<entry id="19" x="332" y="233" type="2" master="1" level="10" curhp="1800" maxhp="1800" energy="70" strength="80" vigour="90" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="2" len="9"/>
+	</entry>
+	<entry id="20" x="2583" y="784" type="2" master="0" level="10" curhp="1800" maxhp="1800" energy="35" strength="50" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="2" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="1" len="10"/>
+	</entry>
+	<entry id="21" x="2323" y="851" type="4" master="0" level="10" curhp="1800" maxhp="1800" energy="50" strength="70" vigour="75" occupy="10" soldier_max="500" soldier_num_1="5" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="1" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="8" len="12"/>
+	</entry>
+	<entry id="22" x="2320" y="144" type="4" master="0" level="10" curhp="1800" maxhp="1800" energy="50" strength="70" vigour="75" occupy="10" soldier_max="500" soldier_num_1="5" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="1" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="8" len="12"/>
+	</entry>
+	<entry id="23" x="2574" y="238" type="2" master="0" level="10" curhp="1800" maxhp="1800" energy="35" strength="50" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="2" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="1" len="9"/>
+	</entry>
+</LevelEditor>
+<TerrainEditor path="road00124.png">
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="53" y="936" z="23"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="6" y="798" z="161"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="-7" y="651" z="308"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="-4" y="582" z="377"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="-9" y="501" z="458"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="-9" y="425" z="534"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="-11" y="287" z="672"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="0" y="204" z="755"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="38" y="133" z="826"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2" y="57" z="902"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="90" y="30" z="929"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="130" y="85" z="874"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="190" y="11" z="948"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="278" y="-21" z="981"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="59" y="532" z="427"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="54" y="456" z="503"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="57" y="392" z="567"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="33" y="330" z="629"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="47" y="739" z="220"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="78" y="875" z="84"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="88" y="818" z="141"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="806" y="-4" z="964"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="877" y="9" z="950"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="249" y="90" z="869"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="99" y="254" z="705"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="149" y="675" z="284"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="102" y="639" z="320"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="168" y="901" z="58"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="932" y="968" z="-8"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1262" y="23" z="936"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1353" y="2" z="957"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2830" y="951" z="8"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2885" y="889" z="70"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2865" y="808" z="151"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2915" y="744" z="215"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2856" y="677" z="282"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2716" y="963" z="-3"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="142" y="368" z="591"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="130" y="187" z="772"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="349" y="49" z="910"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="140" y="601" z="358"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="233" y="958" z="1"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="147" y="787" z="172"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2758" y="737" z="222"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2758" y="739" z="220"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2737" y="827" z="132"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2887" y="613" z="346"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2782" y="651" z="308"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2858" y="392" z="567"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2906" y="492" z="467"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2775" y="290" z="467"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2775" y="518" z="441"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2870" y="316" z="643"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2858" y="242" z="717"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2858" y="235" z="724"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2837" y="99" z="860"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2758" y="102" z="857"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2661" y="54" z="905"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2854" y="30" z="929"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2554" y="49" z="910"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2728" y="16" z="943"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2445" y="4" z="955"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2114" y="49" z="910"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2007" y="14" z="945"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2178" y="-19" z="979"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2278" y="2" z="957"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2157" y="121" z="838"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1821" y="61" z="898"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1864" y="-7" z="967"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1909" y="64" z="895"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1693" y="35" z="924"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1641" y="126" z="833"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1572" y="38" z="921"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1698" y="-4" z="964"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1388" y="45" z="914"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1427" y="-4" z="964"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1113" y="19" z="940"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="922" y="4" z="955"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="775" y="109" z="850"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="428" y="-4" z="964"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="561" y="-2" z="962"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="727" y="958" z="1"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="328" y="987" z="-27"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="440" y="965" z="-5"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1174" y="968" z="-8"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1082" y="956" z="3"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="984" y="994" z="-34"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1284" y="920" z="39"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1308" y="956" z="3"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1645" y="977" z="-17"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1488" y="970" z="-10"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2154" y="970" z="-10"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2028" y="963" z="-3"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="1819" y="1001" z="-41"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2430" y="946" z="13"/>
+	<entry name="shu_05.png" plist="1" scale="0.7" rotate="0" x="2566" y="960" z="0"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2628" y="944" z="15"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2673" y="903" z="56"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2154" y="901" z="58"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2254" y="960" z="0"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2173" y="827" z="132"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2456" y="770" z="189"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2176" y="632" z="327"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2454" y="868" z="91"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1874" y="929" z="30"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1876" y="929" z="30"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1919" y="963" z="-3"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1760" y="968" z="-8"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1702" y="944" z="15"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1641" y="868" z="91"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1572" y="951" z="8"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1377" y="934" z="25"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1281" y="825" z="134"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1196" y="915" z="44"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="894" y="946" z="13"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="806" y="963" z="-3"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="725" y="865" z="94"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="808" y="922" z="37"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="570" y="968" z="-8"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="504" y="970" z="-10"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="330" y="956" z="3"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="128" y="972" z="-12"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="159" y="856" z="103"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="123" y="730" z="229"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="145" y="485" z="474"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="447" y="116" z="843"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="473" y="52" z="907"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="349" y="116" z="843"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="920" y="59" z="900"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1015" y="14" z="945"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1020" y="66" z="893"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="656" y="4" z="955"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1248" y="118" z="841"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1293" y="204" z="755"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1174" y="85" z="874"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1208" y="59" z="900"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1193" y="9" z="950"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1193" y="11" z="948"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1374" y="99" z="860"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="979" y="111" z="848"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="989" y="380" z="579"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="972" y="432" z="527"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1010" y="492" z="527"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1015" y="428" z="531"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="715" y="192" z="767"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1921" y="394" z="565"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1607" y="197" z="762"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1481" y="116" z="843"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2483" y="121" z="838"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2701" y="159" z="800"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2792" y="187" z="772"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2806" y="171" z="788"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2808" y="171" z="788"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="2877" y="149" z="810"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="1281" y="715" z="244"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="718" y="677" z="282"/>
+	<entry name="shu_04.png" plist="1" scale="0.7" rotate="0" x="461" y="875" z="84"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2735" y="394" z="565"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2735" y="190" z="769"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2445" y="197" z="762"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2452" y="92" z="867"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2361" y="21" z="938"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2002" y="97" z="862"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1562" y="118" z="841"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1486" y="68" z="891"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1289" y="78" z="881"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1067" y="88" z="871"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="963" y="61" z="898"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="841" y="57" z="902"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="839" y="57" z="902"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="689" y="88" z="871"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="692" y="88" z="871"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="863" y="88" z="871"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="706" y="23" z="936"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="459" y="180" z="779"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="225" y="166" z="793"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="195" y="133" z="826"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="152" y="311" z="648"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="176" y="456" z="503"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="456" y="844" z="115"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="242" y="894" z="65"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="913" y="901" z="58"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1236" y="860" z="99"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1555" y="899" z="60"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="1629" y="808" z="151"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2073" y="903" z="56"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2073" y="906" z="53"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2195" y="789" z="170"/>
+	<entry name="xueshan02.png" plist="2" scale="0.4" rotate="0" x="2449" y="837" z="122"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2787" y="451" z="508"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2723" y="606" z="353"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2433" y="711" z="248"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2659" y="891" z="68"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2687" y="687" z="272"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1883" y="368" z="591"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1564" y="185" z="774"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1296" y="171" z="788"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1184" y="123" z="836"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1115" y="88" z="871"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1072" y="71" z="888"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="889" y="111" z="848"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="623" y="38" z="893"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="290" y="104" z="855"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="190" y="340" z="619"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="168" y="558" z="386"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="202" y="737" z="222"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="713" y="832" z="127"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="713" y="830" z="129"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1334" y="877" z="82"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1498" y="920" z="39"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="1940" y="932" z="49"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2209" y="913" z="15"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2473" y="744" z="215"/>
+	<entry name="xueshan03.png" plist="2" scale="0.2" rotate="0" x="2473" y="742" z="217"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2725" y="366" z="593"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2706" y="249" z="710"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2547" y="104" z="855"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2404" y="57" z="902"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2190" y="59" z="900"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2064" y="118" z="841"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="2024" y="71" z="888"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="1752" y="107" z="852"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="1724" y="95" z="864"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="1312" y="128" z="831"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="1032" y="382" z="577"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="982" y="549" z="410"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="746" y="209" z="750"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="732" y="161" z="798"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="497" y="73" z="886"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="432" y="78" z="881"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="261" y="149" z="810"/>
+	<entry name="xueshan04.png" plist="2" scale="0.2" rotate="0" x="164" y="287" z="672"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1605" y="761" z="198"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1638" y="696" z="263"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1593" y="661" z="298"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1688" y="856" z="103"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1660" y="825" z="134"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1674" y="841" z="118"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1329" y="806" z="153"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="1324" y="839" z="120"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="2181" y="751" z="208"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="2181" y="749" z="210"/>
+	<entry name="xueshan04.png" plist="2" scale="0.1" rotate="0" x="2209" y="761" z="198"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="2785" y="373" z="586"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="470" y="811" z="148"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="211" y="723" z="236"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="428" y="192" z="767"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="418" y="137" z="822"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="473" y="140" z="819"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="437" y="154" z="805"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="470" y="154" z="805"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="392" y="97" z="862"/>
+	<entry name="xueshan05.png" plist="2" scale="0.1" rotate="0" x="197" y="233" z="726"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="156" y="266" z="693"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="209" y="290" z="669"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="185" y="523" z="436"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="430" y="806" z="153"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="392" y="901" z="58"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="344" y="920" z="39"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="187" y="856" z="103"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="951" y="925" z="34"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="1410" y="920" z="39"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="1807" y="922" z="37"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="1974" y="903" z="56"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2473" y="725" z="234"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2709" y="656" z="303"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2442" y="230" z="729"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2435" y="123" z="836"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2544" y="109" z="850"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2630" y="116" z="843"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2678" y="121" z="838"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2735" y="347" z="612"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2754" y="444" z="515"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="2723" y="487" z="472"/>
+	<entry name="xueshan05.png" plist="2" scale="0.2" rotate="0" x="715" y="259" z="700"/>
+</TerrainEditor>
+<BlockEditor block_width="32" block_height="32">
+	<entry  x="10" y="7"/>	<entry  x="10" y="8"/>	<entry  x="10" y="9"/>	<entry  x="10" y="10"/>	<entry  x="10" y="11"/>
+	<entry  x="10" y="12"/>	<entry  x="10" y="13"/>	<entry  x="10" y="14"/>	<entry  x="10" y="15"/>	<entry  x="10" y="16"/>
+	<entry  x="10" y="17"/>	<entry  x="10" y="18"/>	<entry  x="10" y="19"/>	<entry  x="10" y="20"/>	<entry  x="10" y="21"/>
+	<entry  x="10" y="22"/>	<entry  x="10" y="23"/>	<entry  x="10" y="24"/>	<entry  x="11" y="15"/>	<entry  x="12" y="15"/>
+	<entry  x="13" y="15"/>	<entry  x="14" y="15"/>	<entry  x="15" y="15"/>	<entry  x="16" y="15"/>	<entry  x="17" y="15"/>
+	<entry  x="18" y="4"/>	<entry  x="18" y="5"/>	<entry  x="18" y="6"/>	<entry  x="18" y="7"/>	<entry  x="18" y="8"/>
+	<entry  x="18" y="9"/>	<entry  x="18" y="10"/>	<entry  x="18" y="11"/>	<entry  x="18" y="12"/>	<entry  x="18" y="13"/>
+	<entry  x="18" y="14"/>	<entry  x="18" y="15"/>	<entry  x="18" y="16"/>	<entry  x="18" y="17"/>	<entry  x="18" y="18"/>
+	<entry  x="18" y="19"/>	<entry  x="18" y="20"/>	<entry  x="18" y="21"/>	<entry  x="18" y="22"/>	<entry  x="18" y="23"/>
+	<entry  x="18" y="24"/>	<entry  x="18" y="25"/>	<entry  x="18" y="26"/>	<entry  x="19" y="15"/>	<entry  x="20" y="15"/>
+	<entry  x="21" y="15"/>	<entry  x="22" y="15"/>	<entry  x="23" y="15"/>	<entry  x="24" y="15"/>	<entry  x="25" y="15"/>
+	<entry  x="26" y="7"/>	<entry  x="26" y="8"/>	<entry  x="26" y="9"/>	<entry  x="26" y="10"/>	<entry  x="26" y="11"/>
+	<entry  x="26" y="12"/>	<entry  x="26" y="13"/>	<entry  x="26" y="14"/>	<entry  x="26" y="15"/>	<entry  x="26" y="16"/>
+	<entry  x="26" y="17"/>	<entry  x="26" y="18"/>	<entry  x="26" y="19"/>	<entry  x="26" y="20"/>	<entry  x="26" y="21"/>
+	<entry  x="26" y="22"/>	<entry  x="26" y="23"/>	<entry  x="26" y="24"/>	<entry  x="27" y="7"/>	<entry  x="27" y="24"/>
+	<entry  x="28" y="7"/>	<entry  x="28" y="24"/>	<entry  x="29" y="7"/>	<entry  x="29" y="24"/>	<entry  x="30" y="7"/>
+	<entry  x="30" y="24"/>	<entry  x="31" y="7"/>	<entry  x="31" y="24"/>	<entry  x="32" y="7"/>	<entry  x="32" y="24"/>
+	<entry  x="33" y="7"/>	<entry  x="33" y="24"/>	<entry  x="34" y="7"/>	<entry  x="34" y="24"/>	<entry  x="35" y="7"/>
+	<entry  x="35" y="8"/>	<entry  x="35" y="9"/>	<entry  x="35" y="10"/>	<entry  x="35" y="11"/>	<entry  x="35" y="12"/>
+	<entry  x="35" y="13"/>	<entry  x="35" y="14"/>	<entry  x="35" y="15"/>	<entry  x="35" y="16"/>	<entry  x="35" y="17"/>
+	<entry  x="35" y="18"/>	<entry  x="35" y="19"/>	<entry  x="35" y="20"/>	<entry  x="35" y="21"/>	<entry  x="35" y="22"/>
+	<entry  x="35" y="23"/>	<entry  x="35" y="24"/>	<entry  x="36" y="15"/>	<entry  x="37" y="15"/>	<entry  x="38" y="15"/>
+	<entry  x="39" y="15"/>	<entry  x="40" y="15"/>	<entry  x="41" y="15"/>	<entry  x="42" y="15"/>	<entry  x="43" y="15"/>
+	<entry  x="44" y="15"/>	<entry  x="45" y="7"/>	<entry  x="45" y="8"/>	<entry  x="45" y="9"/>	<entry  x="45" y="10"/>
+	<entry  x="45" y="11"/>	<entry  x="45" y="12"/>	<entry  x="45" y="13"/>	<entry  x="45" y="14"/>	<entry  x="45" y="15"/>
+	<entry  x="45" y="16"/>	<entry  x="45" y="17"/>	<entry  x="45" y="18"/>	<entry  x="45" y="19"/>	<entry  x="45" y="20"/>
+	<entry  x="45" y="21"/>	<entry  x="45" y="22"/>	<entry  x="45" y="23"/>	<entry  x="45" y="24"/>	<entry  x="46" y="15"/>
+	<entry  x="47" y="15"/>	<entry  x="48" y="15"/>	<entry  x="49" y="15"/>	<entry  x="50" y="15"/>	<entry  x="51" y="15"/>
+	<entry  x="52" y="15"/>	<entry  x="53" y="15"/>	<entry  x="54" y="15"/>	<entry  x="55" y="7"/>	<entry  x="55" y="8"/>
+	<entry  x="55" y="9"/>	<entry  x="55" y="10"/>	<entry  x="55" y="11"/>	<entry  x="55" y="12"/>	<entry  x="55" y="13"/>
+	<entry  x="55" y="14"/>	<entry  x="55" y="15"/>	<entry  x="55" y="16"/>	<entry  x="55" y="17"/>	<entry  x="55" y="18"/>
+	<entry  x="55" y="19"/>	<entry  x="55" y="20"/>	<entry  x="55" y="21"/>	<entry  x="55" y="22"/>	<entry  x="55" y="23"/>
+	<entry  x="55" y="24"/>	<entry  x="56" y="7"/>	<entry  x="56" y="24"/>	<entry  x="57" y="7"/>	<entry  x="57" y="24"/>
+	<entry  x="58" y="7"/>	<entry  x="58" y="24"/>	<entry  x="59" y="7"/>	<entry  x="59" y="24"/>	<entry  x="60" y="7"/>
+	<entry  x="60" y="24"/>	<entry  x="61" y="7"/>	<entry  x="61" y="24"/>	<entry  x="62" y="7"/>	<entry  x="62" y="24"/>
+	<entry  x="63" y="7"/>	<entry  x="63" y="24"/>	<entry  x="64" y="7"/>	<entry  x="64" y="8"/>	<entry  x="64" y="9"/>
+	<entry  x="64" y="10"/>	<entry  x="64" y="11"/>	<entry  x="64" y="12"/>	<entry  x="64" y="13"/>	<entry  x="64" y="14"/>
+	<entry  x="64" y="15"/>	<entry  x="64" y="16"/>	<entry  x="64" y="17"/>	<entry  x="64" y="18"/>	<entry  x="64" y="19"/>
+	<entry  x="64" y="20"/>	<entry  x="64" y="21"/>	<entry  x="64" y="22"/>	<entry  x="64" y="23"/>	<entry  x="64" y="24"/>
+	<entry  x="65" y="15"/>	<entry  x="66" y="15"/>	<entry  x="67" y="15"/>	<entry  x="68" y="15"/>	<entry  x="69" y="15"/>
+	<entry  x="70" y="15"/>	<entry  x="71" y="15"/>	<entry  x="72" y="4"/>	<entry  x="72" y="5"/>	<entry  x="72" y="6"/>
+	<entry  x="72" y="7"/>	<entry  x="72" y="8"/>	<entry  x="72" y="9"/>	<entry  x="72" y="10"/>	<entry  x="72" y="11"/>
+	<entry  x="72" y="12"/>	<entry  x="72" y="13"/>	<entry  x="72" y="14"/>	<entry  x="72" y="15"/>	<entry  x="72" y="16"/>
+	<entry  x="72" y="17"/>	<entry  x="72" y="18"/>	<entry  x="72" y="19"/>	<entry  x="72" y="20"/>	<entry  x="72" y="21"/>
+	<entry  x="72" y="22"/>	<entry  x="72" y="23"/>	<entry  x="72" y="24"/>	<entry  x="72" y="25"/>	<entry  x="72" y="26"/>
+	<entry  x="73" y="15"/>	<entry  x="74" y="15"/>	<entry  x="75" y="15"/>	<entry  x="76" y="15"/>	<entry  x="77" y="15"/>
+	<entry  x="78" y="15"/>	<entry  x="79" y="15"/>	<entry  x="80" y="7"/>	<entry  x="80" y="8"/>	<entry  x="80" y="9"/>
+	<entry  x="80" y="10"/>	<entry  x="80" y="11"/>	<entry  x="80" y="12"/>	<entry  x="80" y="13"/>	<entry  x="80" y="14"/>
+	<entry  x="80" y="15"/>	<entry  x="80" y="16"/>	<entry  x="80" y="17"/>	<entry  x="80" y="18"/>	<entry  x="80" y="19"/>
+	<entry  x="80" y="20"/>	<entry  x="80" y="21"/>	<entry  x="80" y="22"/>	<entry  x="80" y="23"/>	<entry  x="80" y="24"/>
+
+</BlockEditor>
+<MasterEditor>
+	<entry id="0" cheat="1" size="0" size_rand="0" color="2" group="0"/>
+	<entry id="1" cheat="1.74" size="10" size_rand="5" color="0" group="1"/>
+	<entry id="2" cheat="1.74" size="10" size_rand="5" color="3" group="1"/>
+	<entry id="3" cheat="1" size="20" size_rand="20" color="0" group="3"/>
+</MasterEditor>
+</Root>

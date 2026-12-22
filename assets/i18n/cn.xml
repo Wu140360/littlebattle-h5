@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<entry id="tips01_labTitle"   	text="欢迎来到小小战争"/>
+	<entry id="tips01_labTitle01"   text="在这个世界中，有着自己简单的规则"/>
+	<entry id="tips01_labHit01"   	text="保护你的主堡！"/>
+	<entry id="tips01_labHit02"   	text="摧毁敌人的主堡"/>
+	<entry id="tips01_labHit03"    	text="仅仅需要训练和派遣士兵"/>
+	<entry id="tips01_labSetout"   	text="进入战斗"/>
+
+	<entry id="tips0201_labTitle"   	text="兵种克制关系"/>
+	<entry id="tips0201_labWarr"   		text="步兵"/>
+	<entry id="tips0201_labArcher"   	text="弓手"/>
+	<entry id="tips0201_labGiant"   	text="武士"/>
+	<entry id="tips0201_labHit"   		text="战役2建议：用弓手去攻击敌人的步兵"/>
+	<entry id="tips0201_btnHit01"   	text="跳过"/>
+	<entry id="tips0201_labNext"   		text="下一页"/>
+	
+	<entry id="tips0202_labTitle"   	text="兵种克制关系"/>
+	<entry id="tips0202_labTitle01"   	text="优势"/>
+	<entry id="tips0202_labTitle02"   	text="影响"/>
+	<entry id="tips0202_labGiant"   	text="武士"/>
+	<entry id="tips0202_labArcher"   	text="弓手"/>
+	<entry id="tips0202_labWarr"   		text="步兵"/>
+	<entry id="tips0202_labHp"   		text="生命"/>
+	<entry id="tips0202_labDmg"   		text="伤害"/>
+	<entry id="tips0202_labSpeed"   	text="速度"/>
+	<entry id="tips0202_labEnergy"   	text="能量"/>
+	<entry id="tips0202_labStrength"   	text="力量"/>
+	<entry id="tips0202_labVigor"   	text="活力"/>
+	<entry id="tips0202_labOk"   		text="进入战斗"/>
+
+
+	<entry id="tips03_labTitle"   	text="点击切换"/>
+	<entry id="tips03_labHit01"   	text="暂停"/>
+	<entry id="tips03_labHit02"   	text="步兵"/>
+	<entry id="tips03_labHit03"   	text="弓手"/>
+	<entry id="tips03_labHit04"   	text="武士"/>
+	<entry id="tips03_labHit05"   	text="进入战斗"/>
+	<entry id="tips03_labHit"   	text="战役3建议：用步兵去攻击敌人的武士"/>
+	
+	<entry id="tips04_labTitle"   	text="防御塔"/>
+	<entry id="tips04_labUp01"   	text="升级"/>
+	<entry id="tips04_labUp02"   	text="升级"/>
+	<entry id="tips04_labUp03"   	text="升级"/>
+	<entry id="tips04_labTower01"   	text="箭塔"/>
+	<entry id="tips04_labTower02"   	text="高级箭塔"/>
+	<entry id="tips04_labTower03"   	text="炮塔"/>
+	<entry id="tips04_labTower04"   	text="闪电塔"/>
+	<entry id="tips04_TxtHist"   	text="箭塔血厚而且可以对敌人造成大量伤害。"/>
+	<entry id="tips04_labOk"     	text="进入战斗"/>
+
+	<entry id="tips05_labTitle"   	text="广场"/>
+	<entry id="tips05_labHit01"   	text="广场不会被占领"/>
+	<entry id="tips05_labHit02"   	text="任何人都可以通过广场"/>
+	<entry id="tips05_labHit03"   	text="你可以在广场驻扎"/>
+	<entry id="tips05_labOk"   		text="进入战斗"/>
+
+	<entry id="tips06_labTitle"   	text="指挥官的技能"/>
+	<entry id="tips06_TxtHit01"   	text="征兵：可对周围有自己士兵的建筑使用，"/>
+	<entry id="tips06_TxtHit012"   	text="      召唤10个骷髅战士。"/>
+	<entry id="tips06_TxtHit02"   	text="圣光：可对周围有自己士兵的建筑使用，"/>
+	<entry id="tips06_TxtHit022"   	text="      恢复建筑及周围士兵的血量。"/>
+	<entry id="tips06_TxtHit03"   	text="加速：可使选中区域内士兵的移动速度"/>
+	<entry id="tips06_TxtHit032"   	text="      大幅提升。"/>
+	<entry id="tips06_labOk"   		text="进入战斗"/>
+
+	<entry id="tips07_labTitle"   	text="阵营的颜色标识"/>
+	<entry id="tips07_labHit01"   	text="你"/>
+	<entry id="tips07_labHit02"   	text="盟友"/>
+	<entry id="tips07_labHit03"   	text="敌军"/>
+	<entry id="tips07_labHit04"   	text="敌军"/>
+	<entry id="tips07_labHit"   	text="战役的目标就是消灭所有敌人，别忘了和盟友配合。"/>
+	<entry id="tips07_labOk"   		text="进入战斗"/>
+
+	<entry id="tips08_labTitle"   	text="雕像"/>
+	<entry id="tips08_labHit01"   	text="雕像散发着强大的魔法力量，挡住了所有人的去路，"/>
+	<entry id="tips08_labHit02"   	text="摧毁雕像后，所有人都可从它身边通过。"/>
+	<entry id="tips08_labOk"   		text="进入战斗"/>	
+
+	<entry id="tips09_labTitle"   	text="跳板"/>
+	<entry id="tips09_labHit01"   	text="跳板是一个魔法装置，"/>
+	<entry id="tips09_labHit02"   	text="它能将经过的任何人弹到远处的某个地方。"/>
+	<entry id="tips09_labOk"   		text="进入战斗"/>
+
+	<entry id="build_farm"   		text="先建农场"/>
+	<entry id="build_barrack"   	text="再建兵营"/>
+	<entry id="build_here"   		text="重建即占领"/>
+	<entry id="start_here"   		text="点击开始"/>
+
+	<entry id="stage_ui_hero"   	text="英雄"/>
+	<entry id="stage_ui_shop"   	text="商店"/>
+	<entry id="stage_ui_strength"   text="角色强化"/>
+	<entry id="stage_ui_enhance"    text="强化"/>
+	<entry id="stage_ui_achievement"   text="成就"/>
+
+	<entry id="stage_ui_labHit123"   text="指挥官："/>
+	<entry id="stage_ui_btnChanger_1"   text="修改"/>
+	<entry id="stage_ui_btnChanger_2"   text="确定"/>
+	
+	<entry id="stage_ui_msgbox_title"   text="您仅仅可以修改一次。"/>
+	<entry id="stage_ui_msgbox_msg"   text="修改名称"/>
+	<entry id="stage_ui_labLottery"   text="幸运罗盘"/>
+	
+
+	<entry id="to_battle_tobattlepic"   text="开始战斗"/>
+	<entry id="to_battle_labNormal"   text="普通"/>
+	<entry id="to_battle_labHard"   text="困难"/>
+	<entry id="to_battle_Notconquered"   text="未挑战"/>
+	<entry id="to_battle_record"   text="%02d:%02d[全球第%d名]"/>
+
+	<entry id="achievement_labTitile"   text="成就系统"/>
+	<entry id="achievement_labReward"   text="奖励:"/>
+	<entry id="achievement_complated"   text="完成时间：%02d:%02d"/>
+	<entry id="achievement_rank"   			text="全球排名：%d"/>
+	<entry id="achievement_normal_level"   	text="关卡 %d"/>
+	<entry id="achievement_hard_level"   	text="关卡 %d 困难模式"/>
+	<entry id="achievement_lab_1"   text="任务达成"/>
+	<entry id="achievement_lab_2"   text="关卡战绩"/>
+	<entry id="achievement_lab_3"   text="挑战比拼"/>
+	<entry id="achievement_lab_loading"   text="加载中"/>
+
+	<entry id="UpgradeBuilding_title"   text="建筑强化"/>
+	<entry id="UpgradeBuilding_barrack_name"   	text="兵营"/>	
+	<entry id="UpgradeBuilding_farm_name"   	text="农场"/>	
+	<entry id="UpgradeBuilding_tower_name"   	text="箭塔"/>		
+	<entry id="UpgradeBuilding_upgrade_name"   	text="强化"/>
+	<entry id="UpgradeBuilding_upgrade_max"   	text="最高等级"/>
+	<entry id="UpgradeBuilding_hint"   			text="强化建筑可大幅提升建筑的血量和整体扩张速度。"/>
+	<entry id="UpgradeBuilding_math_barrack_product_0"   			text="士兵产率增加 %d/5m !"/>
+	<entry id="UpgradeBuilding_math_barrack_product_1"   			text="士兵产率增加 %d+%d/5m"/>
+	<entry id="UpgradeBuilding_math_barrack_hitpoint_0"   			text="生命值增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_barrack_hitpoint_1"   			text="生命值增加 %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_farm_product_0"   				text="食物产率增加 %d/5s !"/>
+	<entry id="UpgradeBuilding_math_farm_product_1"   				text="食物产率增加 %d+%d/5s"/>
+	<entry id="UpgradeBuilding_math_farm_hitpoint_0"   				text="生命值增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_farm_hitpoint_1"   				text="生命值增加 %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_tower_damage_0"   				text="伤害增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_tower_damage_1"   				text="伤害增加 %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_tower_hitpoint_0"   			text="生命值增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_tower_hitpoint_1"   			text="生命值增加 %d+%d%%"/>
+
+	<entry id="UpgradeWarrior_upgrade_soldier_title"   				text="士兵强化"/>
+	<entry id="UpgradeWarrior_name_warrior"   						text="步兵"/>	
+	<entry id="UpgradeWarrior_name_archer"   						text="弓手"/>	
+	<entry id="UpgradeWarrior_name_giant"   						text="武士"/>		
+	<entry id="UpgradeWarrior_upgrade_name"   						text="强化"/>
+	<entry id="UpgradeWarrior_upgrade_max"   						text="已达最高等级"/>
+	<entry id="UpgradeWarrior_hint"   								text="强化士兵可大幅提升士兵的战斗力和派遣速度"/>
+
+	<entry id="UpgradeBuilding_math_damage_0"   			text="伤害增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_damage_1"   			text="伤害增加 %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_hitpoint_0"   			text="生命增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_hitpoint_1"   			text="生命增加 %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_speed_0"   			text="速度增加 %d%% !"/>
+	<entry id="UpgradeBuilding_math_speed_1"   			text="速度增加 %d+%d%%"/>
+
+	
+
+	<entry id="buttons_infoname"   				text="信息"/>
+	<entry id="buttons_sellname"   				text="拆除"/>
+	<entry id="buttons_movetoname" 				text="派遣"/>
+	<entry id="buttons_rebuildname" 			text="重建"/>
+	<entry id="buttons_farmname" 				text="农场"/>
+	<entry id="buttons_barrackname" 			text="兵营"/>
+	<entry id="buttons_towername" 				text="箭塔"/>
+	<entry id="buttons_levelupname" 			text="升级"/>
+	<entry id="buttons_warriorname" 			text="步兵"/>
+	<entry id="buttons_archername" 				text="弓手"/>
+	<entry id="buttons_giantname" 				text="武士"/>
+	<entry id="buttons_pausename" 				text="暂停"/>
+
+	<entry id="ui_info_castle" 					text="指挥官: 战斗已经持续了 %d 秒了，$快点，我们必须在 %d 秒内取得胜利。"/>		
+	<entry id="ui_info_square" 					text="广场，任何人都可以通过，当然你也可以驻扎士兵在广场上。"/>
+	<entry id="ui_info_block" 					text="雕像，任何人都不可通过，除非你战胜我。"/>	
+	<entry id="ui_info_gateway"					text="跳板，是个魔法装置，将任何经过的人弹到别处。"/>
+	<entry id="ui_info_other_1"					text="恭喜，这个地基各项属性都不错，$ 占领它即代表好的开始。"/>
+	<entry id="ui_info_other_2"					text="这个地基非常适合建造箭塔(攻击高)， $如果建造兵营的话，非常适合训练弓手(攻击高)。"/>
+	<entry id="ui_info_other_3"					text="这个地基如果建造兵营的话，非常适合 $建造武士(生命高)，建造农场的话，总产量比较高。"/>
+	<entry id="ui_info_other_4"					text="这个地基非常适合建造农场(产率高)， $如果建造兵营的话，非常适合训练步兵(移动快)。"/>
+
+	<entry id="ui_info_energy" 					text="能量"/>
+	<entry id="ui_info_strength" 				text="力量"/>
+	<entry id="ui_info_vigor" 					text="活力"/>
+	<entry id="ui_info_info" 					text="信息"/>
+
+	<entry id="ui_toy_labTitle" 				text="报告指挥官，我们发现一些宝石，请您鉴定，祝您好运！"/>
+	<entry id="level101_lab1" 					text="建个农场生产食物"/>
+	<entry id="level101_lab2" 					text="建个兵营生产士兵"/>
+	<entry id="level101_lab3" 					text="攻击敌兵据点并重建"/>
+	<entry id="level101_lab4" 					text="摧毁敌兵主堡"/>
+
+	<entry id="WinUI2_use_time" 				text="完成时间 : %02d:%02d"/>
+	
+	<entry id="tips04_TxtHist1"   	text="据点“力量”属性越高，所建箭塔的攻击越高。"/>
+	<entry id="tips04_TxtHist2"   	text="顺便说下，据点“活力”属性越高，所建农场的产率越大。"/>
+	
+	<entry id="tips01_1_labTitle"   			text="操作说明"/>
+	<entry id="tips01_1_labHits"   				text="通过缩放可以用更好的视角指挥战斗"/>
+	<entry id="tips01_1_labSkip"   				text="进入战斗"/>
+	<entry id="tips01_1_labNext"   				text="下一个"/>
+
+	<entry id="tips01_2_labTitle"   			text="设定自动派兵"/>
+	<entry id="tips01_2_labHit0"   				text="选中兵营"/>
+	<entry id="tips01_2_labHit1"   				text="点派遣按钮"/>
+	<entry id="tips01_2_labHit2"   				text="点选目标据点(下方有光环)"/>
+	<entry id="tips01_2_labOK"   				text="进入战斗"/>
+
+
+	
+	<entry id="ToBattle_labForce"   				text="我们的部队:"/>
+	<entry id="ToBattle_lab_mode"   				text="模式"/>
+	<entry id="ToBattle_lab_mode0"   				text="简单"/>
+	<entry id="ToBattle_lab_mode1"   				text="困难"/>
+	<entry id="ToBattle_labHero"   				text="使用%d瓶紫药水，提升英雄1.5倍经验"/>
+
+
+	<entry id="hero_btnGetNow_1"   				text="unlock"/>
+	<entry id="hero_btnGetNow_2"   				text="上 场"/>	
+	<entry id="hero_btnGetNow_3"   				text="休 息"/>	
+	<entry id="hero_btnGetNow_4"   				text="人数满"/>
+
+	<entry id="hero_available"   				text="整装待发"/>
+
+	<entry id="hero_btnlab_title_1"   			text="现在就获取"/>
+	<entry id="hero_btnlab_title_2_3"   		text="￥6.00"/>
+	<entry id="hero_btnlab_title_2_4"   		text="￥18.00"/>
+	<entry id="hero_btnlab_title_2_5"   		text="￥50.00"/>
+	<entry id="hero_btnlab_title_2_6"   		text="￥30.00"/>
+
+	<entry id="hero_btnlab_title_3_3"   		text="1800颗宝石"/>
+	<entry id="hero_btnlab_title_3_4"   		text="3500颗宝石"/>
+	<entry id="hero_btnlab_title_3_5"   		text="13500颗宝石"/>
+	<entry id="hero_btnlab_title_3_6"   		text="7500颗宝石"/>
+
+
+	<entry id="hero_img_active_hero_2"   		text="赢取30颗星!"/>
+	<entry id="hero_img_active_hero_3"   		text="完成25个关卡!"/>
+
+	<entry id="hero_lab_hero_name_1"   		text="圣骑士"/>
+	<entry id="hero_lab_hero_name_2"   		text="死亡猎手"/>
+	<entry id="hero_lab_hero_name_3"   		text="泰坦巨人"/>
+	<entry id="hero_lab_hero_name_4"   		text="匠神"/>
+	<entry id="hero_lab_hero_name_5"   		text="飞龙"/>
+	<entry id="hero_lab_hero_name_6"   		text="巫师"/>
+	
+	<entry id="hero_labSkill1_1"   		text="狂暴：增加圣骑士和周围士兵的攻击速度"/>
+	<entry id="hero_labSkill2_1"   		text="10级英雄光环:增加周围士兵的移动速度"/>
+
+	<entry id="hero_labSkill1_2"   		text="骷髅：将杀死的敌兵招募为自己的骷髅兵"/>
+	<entry id="hero_labSkill2_2"   		text="10级英雄光环:增加周围士兵攻击能力"/>
+	
+	<entry id="hero_labSkill1_3"   		text="盾甲：减免泰坦巨人和周围士兵所受伤害"/>
+	<entry id="hero_labSkill2_3"   		text="10级英雄光环:增加周围士兵生命值上限"/>
+
+	<entry id="hero_labSkill1_4"   		text="震地：用巨锤撞击地面，使周围敌兵眩晕"/>
+	<entry id="hero_labSkill2_4"   		text="10级英雄光环:提高己方所有农场生产率"/>
+	
+	<entry id="hero_labSkill1_5"   		text="烈焰：向据点喷火焰 给予敌人巨大创伤"/>
+	<entry id="hero_labSkill2_5"   		text="10级英雄光环:敌人闻风丧胆，命中降低"/>
+	
+	<entry id="hero_labSkill1_6"   		text="食人花：助食人花破土，路过的敌兵惨了"/>
+	<entry id="hero_labSkill2_6"   		text="10级英雄光环:敌人被施诅咒，受伤增加"/>
+
+	<entry id="hero_lab_max_hp"   		text="生命 %d"/>
+	<entry id="hero_lab_attack"   		text="攻击 %d"/>
+	<entry id="hero_lab_speed"   		text="速度 %d"/>
+
+	<entry id="hero_lab_unlock"   		text="第%d关奖励"/>
+
+	<entry id="victory_btnRestart"   		text="重来"/>
+	<entry id="victory_btnContinue"   		text="继续"/>
+
+	<entry id="victory_lab_time"   		text="完成时间 : %02d:%02d"/>
+	<entry id="victory_lab_rank"   		text="战绩排名 : %d"/>
+	<entry id="victory_lab_gems"   		text="宝石奖励 : %d"/>
+	<entry id="victory_labExp"   		text="英雄经验 : %d"/>
+	<entry id="victory_labExp_1"   		text="英雄经验 : 无英雄"/>
+
+	<entry id="lost_btnQuit"   			text="退出"/>
+	<entry id="lost_btnTryAgain"   		text="重来"/>
+	<entry id="lost_lab_upgrade"   		text="强化"/>
+
+
+	<entry id="Achievement_claim"   			text="领取"/>
+
+	<entry id="ToBattle_lablimit"   			text="建筑等级限制：%d级"/>
+	
+	<entry id="buildingUI_labArmy"   			text="我军: %d  敌军: %d"/>
+
+	<entry id="uMainUI_btn_resume"   			text="继续"/>
+	<entry id="uMainUI_btn_quit"   				text="退出关卡"/>
+	<entry id="uMainUI_btn_restart"   			text="重新开始"/>
+
+	<entry id="uMainUI_lab_confirm_title"   	text="确认"/>
+	<entry id="uMainUI_lab_confirm_info"   		text="拆除建筑换取%d个食物？"/>
+	<entry id="uMainUI_btn_confirm"   			text="确定"/>
+	<entry id="uMainUI_billboard1"   			text="指挥官%s 完胜第%d关，获得全球第%d名，仅用 %d分%d秒!"/>
+	<entry id="uMainUI_billboard2"   			text="指挥官%s 完胜第%d关困难，获得全球第%d名，仅用 %d分%d秒!"/>
+
+	<entry id="uShopping_lab_first_0"   			text="亲，为感谢您对我们游戏的支持，首次充值可以获得双倍宝石，多充多得哦。"/>
+	<entry id="uShopping_lab_first_1"   			text="宝石可以用来强化士兵、使用特殊技能、复活英雄。"/>
+
+	<entry id="uShopping_lab_gems_title_1"   			text="一把宝石"/>
+	<entry id="uShopping_lab_gems_title_2"   			text="一袋宝石"/>
+	<entry id="uShopping_lab_gems_title_3"   			text="一箱宝石"/>
+	
+	<entry id="Shopping_buy_handful"   				text="¥18.00"/>
+	<entry id="Shopping_buy_bagof"   				text="¥30.00"/>
+	<entry id="Shopping_buy_chestof"   				text="¥68.00"/>
+	<entry id="Shopping_btn_buy"   			        text="购 买"/>
+		
+	<entry id="Lottery_lab_result"   				text="%d颗宝石"/>
+	<entry id="Lottery_btn_cancel"   				text="退 出"/>
+	<entry id="Lottery_btn_ok"   					text="确定"/>
+
+	<entry id="herobtn_lab_hero_level"   				text="等级 %d"/>
+	<entry id="BUILDING_UI_LAB_ARMY"   				text="士兵 (%d/%d)"/>
+	<entry id="building_ui_occupy_soldier"   		text="派%d个士兵占领"/>
+
+	<entry id="ERROR"   							text="ERROR"/>
+	<entry id="Request_Product_List_Error"   		text="商品ID错误:%d"/>
+
+	<entry id="TRANSACTION_COMPLETED"   			text="交易完成"/>
+	<entry id="TRANSACTION_COMPLETED_1"   			text="宝石已添加，祝您游戏愉快"/>
+	<entry id="TRANSACTION_COMPLETED_2"   			text="确认"/>
+
+
+	<entry id="TRANSACTION_FAILED"   				text="交易失败"/>
+	<entry id="TRANSACTION_RESTORED"   				text="恢复已购买的英雄"/>
+	<entry id="TRANSACTION_RESTORED_1"   			text="英雄已经恢复"/>
+
+
+	<entry id="Waiting"   							text="交易中"/>
+	<entry id="Waiting_1"   						text="正在请求数据，请耐心等待"/>
+	<entry id="ERROR_1"   							text="请确认您要购买的商品"/>
+
+	<entry id="STUDIO_UI_labHit1"   				text="上帝说：要有光，于是便有了光 $我们说：要有好游戏，于是..."/>
+	<entry id="STUDIO_UI_labHit2"   				text="亲,我们很努力在做游戏,给个评价呗："/>
+	<entry id="STUDIO_UI_labHit3"   				text="有任何问题请及时反馈给我们："/>
+	<entry id="STUDIO_UI_labHit4"   				text="e-mail:ljduuuu@gmail.com"/>
+	<entry id="STUDIO_UI_labHit5"   				text="如果喜欢我们的游戏，请分享给您的朋友："/>
+	<entry id="LOGIN_UI_labUID"   					text="进入QQ群后联系客服，可得1000宝石，需提供您的优惠码：%u"/>
+
+	<entry id="DIALOG_MINE_0"   					text="士兵：报告队长，占领成功"/>
+	<entry id="DIALOG_MINE_1"   					text="队长：好，前方通路已经打开，继续前进！"/>
+	<entry id="DIALOG_MINE_2"   					text="参谋：粮食生产开始，可以训练更多士兵了"/>
+
+	<entry id="DIALOG_BARRACK_0"   					text="参谋：士兵训练开始,个个生龙活虎，随时待命"/>
+	<entry id="DIALOG_BARRACK_1"   					text="士兵：报告队长，前方有两条路，分别有兵营和箭塔"/>
+	<entry id="DIALOG_BARRACK_2"   					text="队长：兵营容易，又能消灭有生力量，立马向兵营前进！"/>
+
+	<entry id="DIALOG_EBARRACK_0"   				text="士兵：报告队长，兵营已经攻占，正在重建过程中"/>
+	<entry id="DIALOG_EBARRACK_1"   				text="队长：嗯，可以继续前进了，敌人主堡就在面前，兄弟们，冲啊！"/>
+	
+	<entry id="Lottery_labHit"   				    text="再来一次"/>
+	<entry id="Lottery_btnAgain"   				    text="免费抽取"/>
+	<entry id="Lottery_get_hero_hit_3"   			text="泰坦苏醒了"/>
+	<entry id="Lottery_get_hero_hit_4"   			text="匠神苏醒了"/>
+	<entry id="Lottery_get_hero_hit_5"   			text="飞龙苏醒了"/>
+	<entry id="Lottery_get_hero_hit_6"   			text="巫师苏醒了"/>
+
+	<entry id="buy_dialog_2_labHit1"   				text="强化精灵来了，祝您一臂之力"/>
+	<entry id="buy_dialog_2_labHit2"   				text="立即升到%d星"/>
+	<entry id="buy_dialog_2_labHit4"   				text="6元"/>
+
+	<entry id="buy_dialog_labHit1_1"   				text="你要花6元获得更多宝石吗？"/>
+	<entry id="buy_dialog_labHit1_2"   				text="你要花6元获得更多紫药剂吗？"/>
+	<entry id="buy_dialog_labHit1_3"   				text="你要花6元获得更多宝剑吗？"/>
+	<entry id="buy_dialog_labHit1_4"   				text="你要花6元获得更多钢材吗？"/>
+	<entry id="buy_dialog_labHit1_5"   				text="你要花6元获得更多宝典吗？"/>
+	<entry id="buy_dialog_labHit3"   				text="购买"/>
+	<!--下面这6行用于android-->
+	<entry id="buy_dialog_2_labHit1_a"   			text="强化精灵来了，祝您一臂之力"/>
+	<entry id="buy_dialog_2_labHit2_a"   			text="立即升到%d星"/>
+	<entry id="buy_dialog_2_labHit4_a"   			text="%d颗宝石"/>
+	
+	<entry id="buy_dialog_labHit1_1_a"   			text="你要花6元获得更多宝石吗？"/>
+	<entry id="buy_dialog_labHit1_2_a"   			text="用600颗宝石兑换更多紫药剂吗？"/>
+	<entry id="buy_dialog_labHit1_3_a"   			text="用600颗宝石兑换更多宝剑吗？"/>
+	<entry id="buy_dialog_labHit1_4_a"   			text="用600颗宝石兑换更多钢材吗？"/>
+	<entry id="buy_dialog_labHit1_5_a"   			text="用600颗宝石兑换更多宝典吗？"/>
+	<entry id="buy_dialog_labHit3_a"   				text="兑换"/>
+	
+	<entry id="buy_dialog_message_1"   				text="兑换失败"/>
+	<entry id="buy_dialog_message_2"   				text="宝石数量不足"/>
+	
+</root>
+

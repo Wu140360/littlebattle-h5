@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<entry sound="sound/barrack_create_0.mp3"/>
+	<entry sound="sound/barrack_create_1.mp3"/>
+	<entry sound="sound/barrack_create_2.mp3"/>
+	<entry sound="sound/barrack_create_3.mp3"/>
+	<entry sound="sound/barrack_destroy_0.mp3"/>
+	<entry sound="sound/barrack_destroy_1.mp3"/>
+	<entry sound="sound/barrack_destroy_2.mp3"/>
+	<entry sound="sound/barrack_destroy_3.mp3"/>
+	
+	<entry sound="sound/town_attack_0.mp3"/>
+	<entry sound="sound/town_attack_1.mp3"/>
+	<entry sound="sound/town_attack_2.mp3"/>
+	<entry sound="sound/town_attack_3.mp3"/>
+
+	<entry sound="sound/town_create_0.mp3"/>
+	<entry sound="sound/town_create_2.mp3"/>
+	<entry sound="sound/town_create_3.mp3"/>
+	<entry sound="sound/town_create_4.mp3"/>
+	
+	<entry sound="sound/town_destroy_0.mp3"/>
+	<entry sound="sound/town_destroy_1.mp3"/>
+	
+	<entry sound="sound/war_attack_1.mp3"/>
+	<entry sound="sound/war_attack_2.mp3"/>
+	<entry sound="sound/war_attack_3.mp3"/>
+	<entry sound="sound/war_attack_4.mp3"/>
+
+	<entry sound="sound/war_attacked_1.mp3"/>
+	<entry sound="sound/war_attacked_2.mp3"/>
+	
+
+	<entry sound="sound/archer_die_1.mp3"/>
+	<entry sound="sound/archer_die_2.mp3"/>
+	<entry sound="sound/archer_die_3.mp3"/>
+	<entry sound="sound/archer_die_4.mp3"/>
+	<entry sound="sound/archer_die_5.mp3"/>
+	<entry sound="sound/archer_die_6.mp3"/>
+	
+	<entry sound="sound/war_move_1.mp3"/>
+	<entry sound="sound/war_move_2.mp3"/>
+	
+	<entry sound="sound/war_die_1.mp3"/>
+	<entry sound="sound/war_die_2.mp3"/>
+	<entry sound="sound/war_die_3.mp3"/>
+	<entry sound="sound/war_die_4.mp3"/>
+	<entry sound="sound/war_die_5.mp3"/>
+	<entry sound="sound/war_die_6.mp3"/>
+	<entry sound="sound/war_die_7.mp3"/>
+
+
+	<entry sound="sound/move_to_1.mp3"/>
+	<entry sound="sound/move_to_2.mp3"/>
+	
+	<entry sound="sound/pop_meun.mp3"/>
+	
+	<entry sound="sound/call_skull_1.mp3"/>
+	<entry sound="sound/call_skull_2.mp3"/>
+	
+	<entry sound="sound/skull_attack_1.mp3"/>
+	<entry sound="sound/skull_attack_2.mp3"/>
+	
+	
+
+</Resource>
+
+
+
+

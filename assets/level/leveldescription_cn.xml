@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+	<entry level="101" name="战役  1" basepic="1" content="新手教学，摧毁敌人的主堡，就这么简单。"/>
+	<entry level="102" name="战役  2" basepic="1" content="攻击就是最好的防守。"/>
+    <entry level="103" name="战役  3" basepic="1" content="集中优势兵力攻击敌人的薄弱点。"/>
+	<entry level="104" name="战役  4" basepic="1" content="绕道而行可能更好，不要横冲直撞。"/>
+	<entry level="105" name="战役  5" basepic="1" content="当敌人离开他们的据点时，是最好的攻击机会。"/>
+	<entry level="106" name="战役  6" basepic="1" content="尽快占领那块空地，我们需要更多士兵来对付箭塔。"/>
+	<entry level="107" name="战役  7" basepic="3" content="不要急于进攻，观察并寻找合适的时机是战争的关键。"/>
+	<entry level="108" name="战役  8" basepic="2" content="利用箭塔保护自己，去寻找盟友帮忙。"/>
+	<entry level="109" name="战役  9" basepic="2" content="来个解谜游戏，休息休息。"/>
+    <entry level="110" name="战役 10" basepic="1" content="让我们继续前进，从现在起，你需要关注更大的战场。"/>
+	<entry level="111" name="战役 11" basepic="2" content="兵营是战争的活力源泉，及时干掉敌人的兵营是个好主意。"/>
+	<entry level="112" name="战役 12" basepic="2" content="对于三方混战来说，最重要的是了解双方敌人的动向。"/>
+	<entry level="113" name="战役 13" basepic="2" content="把握主动，打破雕像的时间点选好，才能取得胜利。"/>
+	<entry level="114" name="战役 14" basepic="3" content="一场焦灼的战斗，努力争夺并巩固据点，逐个取胜。"/>
+	<entry level="115" name="战役 15" basepic="1" content="考验扩张速度的时候到了，重点是农场和兵营的数量比例。"/>
+	<entry level="116" name="战役 16" basepic="3" content="农场是可以卖掉再建兵营的，一般人我不告诉他。"/>
+	<entry level="117" name="战役 17" basepic="2" content="你需要在粮食耗完之前，取得战斗的胜利。"/>
+	<entry level="118" name="战役 18" basepic="2" content="他们两家结成联盟了，你要保证有足够的粮食。"/>
+	<entry level="119" name="战役 19" basepic="2" content="生存大挑战！记得派小MM去攻击敌人的主堡呦。"/>
+	<entry level="120" name="战役 20" basepic="5" content="敌人又多又凶残，需要集中力量三条线逐个消灭。"/>
+	<entry level="121" name="战役 21" basepic="5" content="你需要在做好防守的同时，尽可能快的扩张地盘。"/>
+	<entry level="122" name="战役 22" basepic="5" content="这次的混战，敌人似乎有些默契，你需要强大而且机警。"/>
+	<entry level="123" name="战役 23" basepic="1" content="敌人研发出新式的炮塔，你必须集中力量消灭它。"/>
+	<entry level="124" name="战役 24" basepic="5" content="这是一场攻守平衡的考验，速度很关键。"/>
+	<entry level="125" name="战役 25" basepic="1" content="防守哪里，进攻哪里，何时进攻，这就是策略。"/>
+	<entry level="126" name="战役 26" basepic="5" content="三方混战，不仅要观察形势，还要积极抢占地盘。"/>
+	<entry level="127" name="战役 27" basepic="1" content="2V2的战斗，及时帮助盟友，可以尽快取得胜利。"/>
+	<entry level="128" name="战役 28" basepic="1" content="残余主力很顽强，要好不留情的消灭他们。"/>
+	<entry level="129" name="战役 29" basepic="3" content="先清掉敌人的援军，把敌人封锁在我们的包围圈内。"/>
+	<entry level="130" name="战役 30" basepic="4" content="胜利就在眼前，就现在，打响最后的歼灭战。"/>
+</Root>
+
+

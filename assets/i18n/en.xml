@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<entry id="tips01_labTitle"   	text="Welcome to the little word"/>
+	<entry id="tips01_labTitle01"   text="in the word, we fight under simple rules"/>
+	<entry id="tips01_labHit01"   	text="To protect our town"/>
+	<entry id="tips01_labHit02"   	text="To destroy the enemy's town"/>
+	<entry id="tips01_labHit03"   	text="we just need to train and send soldiers"/>
+	<entry id="tips01_labSetout"  	text="SET OUT"/>
+
+	<entry id="tips0201_labTitle"   	text="SUPPRESS RELATIONSHIP"/>
+	<entry id="tips0201_labWarr"   		text="warriors"/>
+	<entry id="tips0201_labArcher"   	text="archers"/>
+	<entry id="tips0201_labGiant"   	text="giants"/>
+	<entry id="tips0201_labHit"   		text="SUGGEST: Send archers to attack warriors in battle 2."/>
+	<entry id="tips0201_btnHit01"   	text="SKIP THIS!"/>
+	<entry id="tips0201_labNext"   		text="NEXT!"/>
+	
+	<entry id="tips0202_labTitle"   	text="SUPPRESS RELATIONSHIP"/>
+	<entry id="tips0202_labTitle01"   	text="GOOD AT"/>
+	<entry id="tips0202_labTitle02"   	text="AFFECT"/>
+	<entry id="tips0202_labGiant"   	text="giant"/>
+	<entry id="tips0202_labArcher"   	text="archer"/>
+	<entry id="tips0202_labWarr"   		text="warrior"/>
+	<entry id="tips0202_labHp"   		text="HITPOINT"/>
+	<entry id="tips0202_labDmg"   		text="DAMAGE"/>
+	<entry id="tips0202_labSpeed"   	text="SPEED"/>
+	<entry id="tips0202_labEnergy"   	text="ENERGY"/>
+	<entry id="tips0202_labStrength"   	text="STRENGTH"/>
+	<entry id="tips0202_labVigor"   	text="VIGOR"/>
+	<entry id="tips0202_labOk"   		text="OK"/>
+
+	<entry id="tips03_labTitle"   	text="TAP TO SWITCH"/>
+	<entry id="tips03_labHit01"   	text="PAUSE"/>
+	<entry id="tips03_labHit02"   	text="Warrior"/>
+	<entry id="tips03_labHit03"   	text="Archer"/>
+	<entry id="tips03_labHit04"   	text="Giant"/>
+	<entry id="tips03_labHit05"   	text="OK"/>
+	<entry id="tips03_labHit"   	text="SUGGEST: Send warrior to attack giants in battle 3."/>
+	
+	<entry id="tips04_labTitle"   	text="TOWERS"/>
+	<entry id="tips04_labUp01"   	text="Upgrade"/>
+	<entry id="tips04_labUp02"   	text="Upgrade"/>
+	<entry id="tips04_labUp03"   	text="Upgrade"/>
+	<entry id="tips04_labTower01"   	text="arrow tower"/>
+	<entry id="tips04_labTower02"   	text="advanced arrow tower"/>
+	<entry id="tips04_labTower03"   	text="bomb tower"/>
+	<entry id="tips04_labTower04"   	text="lighting tower"/>
+	<entry id="tips04_TxtHist"   	text="The tower have high hitpoint and can do much damage to soldiers."/>
+	<entry id="tips04_labOk"   	text="OK"/>
+
+	<entry id="tips05_labTitle"   	text="SQUARE"/>
+	<entry id="tips05_labHit01"   	text="square can't be occupied by anyone"/>
+	<entry id="tips05_labHit02"   	text="everyone can pass by square"/>
+	<entry id="tips05_labHit03"   	text="you can also station on square"/>
+	<entry id="tips05_labOk"   		text="OK"/>
+
+	<entry id="tips06_labTitle"   	text="COMMANDER'S SKILLS"/>
+	<entry id="tips06_TxtHit01"   	text="Summon,can use at the base our soldiers"/>
+	<entry id="tips06_TxtHit012"   	text="  arrived,summon 10 skeletons around the base."/>
+	<entry id="tips06_TxtHit02"   	text="Heal,can use at the base our soldiers arrived,"/>
+	<entry id="tips06_TxtHit022"   	text="         heal soldiers around once per second."/>
+	<entry id="tips06_TxtHit03"   	text="Speedup,can use on the soldiers in a selected"/>
+	<entry id="tips06_TxtHit032"   	text="        area, make them faster."/>
+	<entry id="tips06_labOk"   		text="OK"/>
+
+	<entry id="tips07_labTitle"   	text="CAMP COLOR"/>
+	<entry id="tips07_labHit01"   	text="YOU"/>
+	<entry id="tips07_labHit02"   	text="ALLY"/>
+	<entry id="tips07_labHit03"   	text="ENEMY"/>
+	<entry id="tips07_labHit04"   	text="ENEMY"/>
+	<entry id="tips07_labHit"   	text="Defeat all enemies to win the battle,and to cooperate with your ally."/>
+	<entry id="tips07_labOk"   		text="OK"/>
+
+	<entry id="tips08_labTitle"   	text="STATUE"/>
+	<entry id="tips08_labHit01"   	text="The statue in the way holds back everyone with magic power."/>
+	<entry id="tips08_labHit02"   	text="Everyone can pass by when the statue  was broken."/>
+	<entry id="tips08_labOk"   		text="OK!"/>	
+
+	<entry id="tips09_labTitle"   	text="SPRINGBOARD"/>
+	<entry id="tips09_labHit01"   	text="Springboard is a magic device,"/>
+	<entry id="tips09_labHit02"   	text="which can transport anyone close to another place."/>
+	<entry id="tips09_labOk"   		text="OK!"/>	
+
+	<entry id="build_farm"   		text="BUILD A FARM"/>
+	<entry id="build_barrack"   	text="BUILD A BARRACK"/>
+	<entry id="build_here"   		text="REBUILD (OCCUPY)"/>
+	<entry id="start_here"   		text="START HERE"/>
+
+	<entry id="stage_ui_hero"   	text="HERO"/>
+	<entry id="stage_ui_shop"   	text="SHOP"/>
+	<entry id="stage_ui_strength"   text="STRENGTH"/>
+	<entry id="stage_ui_enhance"   text="UPGRADE"/>
+	<entry id="stage_ui_achievement"   text="ACHIEVE"/>
+
+	<entry id="stage_ui_labHit123"   text="Commander："/>
+	<entry id="stage_ui_btnChanger_1"   text="change"/>
+	<entry id="stage_ui_btnChanger_2"   text="OK"/>
+
+	<entry id="stage_ui_msgbox_title"   text="You can change only one time."/>
+	<entry id="stage_ui_msgbox_msg"   text="Change Name"/>
+	<entry id="stage_ui_labLottery"   text="WHEEL"/>
+
+
+	<entry id="to_battle_tobattlepic"   text="To Battle"/>
+	<entry id="to_battle_labNormal"   text="normal"/>
+	<entry id="to_battle_labHard"   text="hard"/>
+	<entry id="to_battle_Notconquered"   text="Not conquered"/>
+
+	<entry id="to_battle_record"   text="%02d:%02d[Rank %d]"/>
+
+
+	<entry id="achievement_labTitile"   text="ACHIEVEMENT"/>
+	<entry id="achievement_labReward"   text="reward:"/>	
+	<entry id="achievement_complated"   text="completed：%02d:%02d"/>
+	<entry id="achievement_rank"   		text="global rank：%d"/>
+	<entry id="achievement_normal_level"   	text="level %d"/>
+	<entry id="achievement_hard_level"   	text="level %d hard"/>
+	<entry id="achievement_lab_1"   text="Complete task"/>
+	<entry id="achievement_lab_2"   text="Battle record"/>
+	<entry id="achievement_lab_3"   text="Challenge claim"/>
+	<entry id="achievement_lab_loading"   text="loading"/>
+
+
+	<entry id="UpgradeBuilding_title"   text="Upgrade building"/>	
+	<entry id="UpgradeBuilding_barrack_name"   	text="Barrack"/>	
+	<entry id="UpgradeBuilding_farm_name"   	text="Farm"/>	
+	<entry id="UpgradeBuilding_tower_name"   	text="Tower"/>	
+	
+	<entry id="UpgradeBuilding_upgrade_name"   	text="Upgrade"/>
+	<entry id="UpgradeBuilding_upgrade_max"   	text="Max Level"/>
+	<entry id="UpgradeBuilding_hint"   			text="Due to technology, the upgradion to higher level have more possibility of failure."/>
+	<entry id="UpgradeBuilding_math_barrack_product_0"   			text="soldier add %d/5m !"/>
+	<entry id="UpgradeBuilding_math_barrack_product_1"   			text="soldier add %d+%d/5m"/>
+	<entry id="UpgradeBuilding_math_barrack_hitpoint_0"   			text="hitpoint inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_barrack_hitpoint_1"   			text="hitpoint inc %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_farm_product_0"   				text="food add %d/5s !"/>
+	<entry id="UpgradeBuilding_math_farm_product_1"   				text="food add %d+%d/5s"/>
+	<entry id="UpgradeBuilding_math_farm_hitpoint_0"   				text="hitpoint inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_farm_hitpoint_1"   				text="hitpoint inc %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_tower_damage_0"   				text="damage inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_tower_damage_1"   				text="damage inc %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_tower_hitpoint_0"   			text="hitpoint inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_tower_hitpoint_1"   			text="hitpoint inc %d+%d%%"/>
+
+	<entry id="UpgradeWarrior_upgrade_soldier_title"   				text="Upgrade soldier"/>
+	<entry id="UpgradeWarrior_name_warrior"   						text="Warrior"/>	
+	<entry id="UpgradeWarrior_name_archer"   						text="Archer"/>	
+	<entry id="UpgradeWarrior_name_giant"   						text="Giant"/>		
+	<entry id="UpgradeWarrior_upgrade_name"   						text="Upgrade"/>
+	<entry id="UpgradeWarrior_upgrade_max"   						text="Max Level"/>
+	<entry id="UpgradeWarrior_hint"   			text=" Due to technology, the upgrade to higher level have more possibility of failure.  "/>
+
+	<entry id="UpgradeBuilding_math_damage_0"   			text="damage inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_damage_1"   			text="damage inc %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_hitpoint_0"   			text="hitpoint inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_hitpoint_1"   			text="hitpoint inc %d+%d%%"/>
+	<entry id="UpgradeBuilding_math_speed_0"   			text="speed inc %d%% !"/>
+	<entry id="UpgradeBuilding_math_speed_1"   			text="speed inc %d+%d%%"/>
+
+	<entry id="Shopping_storetitle"   			text="SHOP"/>
+	
+
+	<entry id="buttons_infoname"   				text="INFO"/>
+	<entry id="buttons_sellname"   				text="SELL"/>
+	<entry id="buttons_movetoname" 				text="MOVETO"/>
+	<entry id="buttons_rebuildname" 			text="REBUID"/>
+	<entry id="buttons_farmname" 				text="FARM"/>
+	<entry id="buttons_barrackname" 			text="BARRACK"/>
+	<entry id="buttons_towername" 				text="TOWER"/>
+	<entry id="buttons_levelupname" 			text="LEVELUP"/>
+	<entry id="buttons_warriorname" 			text="WARRIOR"/>
+	<entry id="buttons_archername" 				text="ARCHER"/>
+	<entry id="buttons_giantname" 				text="GIANT"/>
+	<entry id="buttons_pausename" 				text="PAUSE"/>
+
+	<entry id="ui_info_castle" 					text="Commander: %d second passed. Hurry up,we must win in %d second."/>		
+	<entry id="ui_info_square" 					text="The square, everyone can passby. You can$station on square,but can't prevent others  $from passing by.                                          "/>
+	<entry id="ui_info_block" 					text="Statue: everyone wanted passing by must  $defeat me first.                        "/>	
+	<entry id="ui_info_gateway"					text="Springboard is a magic device, which can$transport anyone nearby to another place."/>
+	<entry id="ui_info_other_1"					text="Congratulations,the base is good $for building anything,$you have got a good beginning."/>
+	<entry id="ui_info_other_2"					text="The base is good for building tower,$(higher strength higher damage)$and good for training archers if built a barrack."/>
+	<entry id="ui_info_other_3"					text="Barrack building on the base is good for$training giants, and farm building on it$can provide more food depending on energy."/>
+	<entry id="ui_info_other_4"					text="The base is good for building farm,$(higher vigor higher food productivity)$ and good for training warriors if built a barrack."/>
+	<entry id="ui_info_energy" 					text="energy"/>
+	<entry id="ui_info_strength" 				text="strength"/>
+	<entry id="ui_info_vigor" 					text="vigor"/>
+	<entry id="ui_info_info" 					text="INFO"/>
+
+	<entry id="ui_toy_labTitle" 				text="Commander, we find some gems ,good luck."/>
+
+	<entry id="level101_lab1" 				text="Build a farm for food"/>
+	<entry id="level101_lab2" 				text="Build a barrack for soldier"/>
+	<entry id="level101_lab3" 				text="Attack and Rebuid"/>
+	<entry id="level101_lab4" 				text="Destroy the enemy!!!"/>
+
+	<entry id="WinUI2_use_time" 			text="complete time : %02d:%02d"/>
+
+	<entry id="tips04_TxtHist1"   			text="The tower which build on base with higher ‘Strength’ have higher damage."/>
+	<entry id="tips04_TxtHist2"   			text="And,the farm build on base with higher 'Vigor' have higher productivity."/>
+
+	<entry id="tips01_1_labTitle"   			text="INSTRUCTION"/>
+
+	<entry id="tips01_1_labHits"   				text="Zoom in or out to have a good sight"/>
+	<entry id="tips01_1_labSkip"   				text="OK"/>
+	<entry id="tips01_1_labNext"   				text="NEXT"/>
+
+	<entry id="tips01_2_labTitle"   			text="SET SENDING"/>
+	<entry id="tips01_2_labHit0"   				text="Select the barrack"/>
+	<entry id="tips01_2_labHit1"   				text="Tap send button"/>
+	<entry id="tips01_2_labHit2"   				text="Tap target(halo under)"/>
+	<entry id="tips01_2_labOK"   				text="OK"/>
+	
+	
+	<entry id="ToBattle_labForce"   				text="our force:"/>
+	<entry id="ToBattle_lab_mode"   				text="mode"/>
+	<entry id="ToBattle_lab_mode0"   				text="easy"/>
+	<entry id="ToBattle_lab_mode1"   				text="hard"/>
+	<entry id="ToBattle_labHero"   				    text="Hero with 1.5*EXP (need %d spells)"/>
+
+	<entry id="hero_btnGetNow_1"   				text="locked"/>
+	<entry id="hero_btnGetNow_2"   				text="ACTIVE"/>	
+	<entry id="hero_btnGetNow_3"   				text="INACTIVE"/>	
+	<entry id="hero_btnGetNow_4"   				text="FULL"/>
+
+	<entry id="hero_available"   				text="available"/>
+
+	<entry id="hero_btnlab_title_1"   			text="GET IT NOW!"/>
+	<entry id="hero_btnlab_title_2_3"   		text="＄0.99"/>
+	<entry id="hero_btnlab_title_2_4"   		text="＄2.99"/>
+	<entry id="hero_btnlab_title_2_5"   		text="＄7.99"/>
+	<entry id="hero_btnlab_title_2_6"   		text="＄4.99"/>
+	
+	<entry id="hero_btnlab_title_3_3"   		text="1800 gems"/>
+	<entry id="hero_btnlab_title_3_4"   		text="3500 gems"/>
+	<entry id="hero_btnlab_title_3_5"   		text="13500 gems"/>
+	<entry id="hero_btnlab_title_3_6"   		text="7500 gems"/>
+
+	<entry id="hero_img_active_hero_2"   		text="win 30 stars !"/>
+	<entry id="hero_img_active_hero_3"   		text="complete 25 levels!"/>
+
+	<entry id="hero_lab_hero_name_1"   		text="Paladin"/>
+	<entry id="hero_lab_hero_name_2"   		text="DeathHunter"/>
+	<entry id="hero_lab_hero_name_3"   		text="Titan"/>
+	<entry id="hero_lab_hero_name_4"   		text="Tvastar"/>
+	<entry id="hero_lab_hero_name_5"   		text="Dragon"/>
+	<entry id="hero_lab_hero_name_6"   		text="Wizard"/>
+
+	<entry id="hero_labSkill1_1"   		text="Stir   Rage:     add attack speed of his soldiers"/>
+	<entry id="hero_labSkill2_1"   		text="LEV10 hero Auru: add move speed of soldiers around"/>
+
+	<entry id="hero_labSkill1_2"   		text="Summon Skeleton: summon skull from one killed by DH"/>
+	<entry id="hero_labSkill2_2"   		text="LEV10 hero Aura: add damage of soldiers around"/>
+	
+	<entry id="hero_labSkill1_3"   		text="Magic Shield:    shield have harm reduced 15% more"/>
+	<entry id="hero_labSkill2_3"   		text="LEV10 hero Aura: add hitpoint of soldiers around"/>
+
+	<entry id="hero_labSkill1_4"   		text="Heavy Punch:     shake the enemies stun for 3 second"/>
+	<entry id="hero_labSkill2_4"   		text="LEV10 hero Aura: make all farm add productivity."/>
+
+	<entry id="hero_labSkill1_5"   		text="Flame Buffet:    flame harm build and enemy around"/>
+	<entry id="hero_labSkill2_5"   		text="LEV10 hero Aura: terrify enemies    fail to attack"/>
+	
+	<entry id="hero_labSkill1_6"   		text="Call Chomper:    chomper will eat the enemy pass by"/>
+	<entry id="hero_labSkill2_6"   		text="LEV10 hero Aura: make enemies weak be harmed more"/>
+
+	<entry id="hero_lab_max_hp"   		text="maxhp %d"/>
+	<entry id="hero_lab_attack"   		text="attack %d"/>
+	<entry id="hero_lab_speed"   		text="speed %d"/>
+
+	<entry id="hero_lab_unlock"   		text="battle %d award"/>
+
+	<entry id="hero_lab_unlock"   		text="battle %d award"/>
+
+	<entry id="victory_btnRestart"   		text="Restart"/>
+	<entry id="victory_btnContinue"   		text="Continue"/>
+	
+	<entry id="victory_lab_time"   		text="complete time: %02d:%02d"/>
+	<entry id="victory_lab_rank"   		text="global rank  : %d"/>
+	<entry id="victory_lab_gems"   		text="gems award   : %d"/>
+	<entry id="victory_labExp"   		text="hero exp     : %d"/>
+	<entry id="victory_labExp_1"   		text="hero exp     : no hero"/>
+
+	<entry id="lost_btnQuit"   			text="Quit"/>
+	<entry id="lost_btnTryAgain"   		text="Try Again"/>
+	<entry id="lost_lab_upgrade"   		text="Upgrade"/>
+	<entry id="Achievement_claim"   			text="claim"/>
+
+	<entry id="ToBattle_lablimit"   			text="building level %d max active"/>
+
+	<entry id="uMainUI_btn_resume"   			text="RESUME"/>
+	<entry id="uMainUI_btn_quit"   				text="QUIT"/>
+	<entry id="uMainUI_btn_restart"   			text="RESTART"/>
+
+	<entry id="uMainUI_lab_confirm_title"   	text="confirm"/>
+	<entry id="uMainUI_lab_confirm_info"   		text="sale for %d food?"/>
+	<entry id="uMainUI_btn_confirm"   			text="Yes"/>
+	<entry id="uMainUI_billboard1"   			text="Awesome, Commander %s conquered Level %d perfectly, Global rank %d, only used %d Min %d Sec!"/>
+	<entry id="uMainUI_billboard2"   			text="Awesome, Commander %s conquered Level %d HARD perfectly, Global rank %d, only used %d Min %d Sec!"/>
+
+
+	<entry id="uShopping_lab_first_0"   			text="You were selected for a marketing test, Can obtain double gems for first buy."/>
+	<entry id="uShopping_lab_first_1"   			text="Gems can be used to upgrade soldiers or use special skill or heal hero."/>
+
+	<entry id="uShopping_lab_gems_title_1"   			text="handful of gems"/>
+	<entry id="uShopping_lab_gems_title_2"   			text="bag of gems"/>
+	<entry id="uShopping_lab_gems_title_3"   			text="chest of gems"/>
+
+	<entry id="Shopping_buy_handful"   				text="＄2.99"/>
+	<entry id="Shopping_buy_bagof"   				text="＄4.99"/>
+	<entry id="Shopping_buy_chestof"   				text="＄9.99"/>
+	<entry id="Shopping_btn_buy"   					text="buy"/>
+
+	<entry id="Lottery_lab_result"   				text="%d Gems"/>
+	<entry id="Lottery_btn_cancel"   				text="Quit"/>
+	<entry id="Lottery_btn_ok"   					text="Done"/>
+
+	<entry id="herobtn_lab_hero_level"   			text="level %d"/>
+
+	<entry id="BUILDING_UI_LAB_ARMY"   				text="soldier (%d/%d)"/>
+	<entry id="building_ui_occupy_soldier"   		text="occupy with %d soldiers"/>
+
+
+	<entry id="ERROR"   							text="ERROR"/>
+	<entry id="Request_Product_List_Error"   		text="Request Product List Error:%d"/>
+
+	<entry id="TRANSACTION_COMPLETED"   			text="TRANSACTION COMPLETED"/>
+	<entry id="TRANSACTION_COMPLETED_1"   			text="Transaction completed. Check your gem number."/>
+	<entry id="TRANSACTION_COMPLETED_2"   			text="OK"/>
+
+
+	<entry id="TRANSACTION_FAILED"   				text="TRANSACTION FAILED"/>
+	<entry id="TRANSACTION_RESTORED"   				text="TRANSACTION RESTORED"/>
+	<entry id="TRANSACTION_RESTORED_1"   			text="Transaction restored. Check your hero."/>
+
+
+	<entry id="Waiting"   							text="Waiting"/>
+	<entry id="Waiting_1"   						text="Purchase IAP Product, please wait."/>
+	<entry id="ERROR_1"   							text="Load products first."/>
+
+	<entry id="STUDIO_UI_labHit1"   				text="God said,Let there be light,$            and there was light;$We  said,let there be good game,then..."/>
+	<entry id="STUDIO_UI_labHit2"   				text="Please leave your suggest on our app:"/>
+	<entry id="STUDIO_UI_labHit3"   				text="If you have any question,contact us:"/>
+	<entry id="STUDIO_UI_labHit4"   				text="e-mail:ljduuuu@gmail.com"/>
+	<entry id="STUDIO_UI_labHit5"   				text="Share the game,since you like it."/>
+	<entry id="LOGIN_UI_labUID"   					text="userid:%u"/>
+
+	<entry id="DIALOG_MINE_0"   					text="Soldier:Captain,Occupation Success"/>
+	<entry id="DIALOG_MINE_1"   					text="Captain:Good,passageway is open,Go ahead!"/>
+	<entry id="DIALOG_MINE_2"   					text="Adjutant:Foods are on line, with which we can train more soldiers"/>
+
+	<entry id="DIALOG_BARRACK_0"   					text="Adjutant:Soldiers are in training, aggressive and always ready"/>
+	<entry id="DIALOG_BARRACK_1"   					text="Soldier:There are two roads ahead,but both blocked by enemy,one barrack another tower"/>
+	<entry id="DIALOG_BARRACK_2"   					text="Captain:Barrack is easy and can destroy their effective,set off for the barrack!"/>
+
+	<entry id="DIALOG_EBARRACK_0"   				text="Soldier:Captain,we have conquered the barrack,it's rebuilding now"/>
+	<entry id="DIALOG_EBARRACK_1"   				text="Captain:Very good, we can move on now,the enemy's town just ahead,go,for victory!"/>
+	
+	<entry id="Lottery_labHit"   				    text="try again"/>
+	<entry id="Lottery_btnAgain"   				    text="FREE DRAW"/>
+
+	<entry id="Lottery_get_hero_hit_3"   			text="Hero titan awake"/>
+	<entry id="Lottery_get_hero_hit_4"   			text="Hero tvastar awake"/>
+	<entry id="Lottery_get_hero_hit_5"   			text="Hero dragon awake"/>
+	<entry id="Lottery_get_hero_hit_6"   			text="Hero wizard awake"/>
+
+	<entry id="buy_dialog_2_labHit1"   				text="I am upgrade booster, Can help you"/>
+	<entry id="buy_dialog_2_labHit2"   				text="Up to star %d directly"/>
+	<entry id="buy_dialog_2_labHit4"   				text="$0.99"/>
+
+	<entry id="buy_dialog_labHit1_1"   				text="Would you like more cheaper gems?"/>
+	<entry id="buy_dialog_labHit1_2"   				text="Would you like more cheaper spells?"/>
+	<entry id="buy_dialog_labHit1_3"   				text="Would you like more cheaper swords?"/>
+	<entry id="buy_dialog_labHit1_4"   				text="Would you like more cheaper steels?"/>
+	<entry id="buy_dialog_labHit1_5"   				text="Would you like more cheaper books?"/>
+	<entry id="buy_dialog_labHit3"   				text="$0.99"/>
+	
+	<entry id="buy_dialog_2_labHit1_a"   			text="I am upgrade booster, Can help you"/>
+	<entry id="buy_dialog_2_labHit2_a"   			text="Up to star %d directly"/>
+	<entry id="buy_dialog_2_labHit4_a"   			text="$0.99"/>
+	<entry id="buy_dialog_labHit1_1_a"   		    text="Would you like more cheaper gems?"/>
+	<entry id="buy_dialog_labHit1_2_a"   		    text="Would you like more cheaper spells?"/>
+	<entry id="buy_dialog_labHit1_3_a"   		    text="Would you like more cheaper swords?"/>
+	<entry id="buy_dialog_labHit1_4_a"   		    text="Would you like more cheaper steels?"/>
+	<entry id="buy_dialog_labHit1_5_a"   		    text="Would you like more cheaper books?"/>
+	<entry id="buy_dialog_labHit3_a"   				text="$0.99"/>
+	
+	<entry id="buy_dialog_message_1"   				text="change failed"/>
+	<entry id="buy_dialog_message_2"   				text="Not enough gems"/>
+</root>
+
+

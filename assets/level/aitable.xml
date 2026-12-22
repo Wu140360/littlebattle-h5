@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSpy v2005 sp2 U (http://www.altova.com) by any (Ru-Board) -->
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by xiao (xiao) -->
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by james (james) -->
+<!--
+状态解释
+AS_NONE 开始
+AS_MV_RANDOM 随机走路
+AS_MV_WAYPOINT 根据路点走路
+AS_DEATH      死亡状态
+AS_MV_ENEMY   追击敌人
+AS_DEAD_ITEM_WAIT 死亡 等待复活状态
+AS_RELIVE  复活
+AS_ATTACK_WAIT 攻击间隔
+AS_DEAD_ITEM   死亡掉落
+AS_DEAD_BONE_WAIT 死体消失等待
+AS_DEAD_BONE   死体消失
+AS_RELIVE_WAIT  复活等待
+AS_ATTACK       攻击
+
+事件解释
+AE_LIVE 是否活着
+AE_DEATH 是否死亡
+AE_HAVE_ENEMY 是否发现敌人
+AE_NEAR_ENEMY 敌人是否在攻击范围内
+AE_LOSE_ENEMY 是否丢失敌人
+AE_AWAY_ENEMY 敌人是否逃跑
+AE_ATTACK_TIMER 是否可以攻击
+AE_DEAD_ITEM_TIMER 道具是否掉落
+AE_DEAD_BONE_TIMER 死体是否可以消失
+-->
+<AI>  
+<!--  调整后的 建筑ai  -->
+ 
+<Group id="6001" name="warrior">
+  	<Transit state="AS_NONE"          event="AE_LIVE"           out="AS_PATROL_MV"/>
+	<Transit state="AS_PATROL_MV"     event="AE_DEATH"      	out="AS_DEATH"/>
+    <Transit state="AS_DEATH"         event="AE_RECYCLE"       	out="AS_RECYCLE"/>
+    <Transit state="AS_RECYCLE"       event="AE_NONE"       	out="AS_NONE"/>
+</Group>
+</AI>
+
+

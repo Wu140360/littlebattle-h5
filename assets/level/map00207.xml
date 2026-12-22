@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+<LevelEditor width="1920" height="1600" food="0" limit="5" time="660" best_time="450" bgm="sound/back_volcano" r="91" g="93" b="90">
+	<entry id="1" x="653" y="624" type="5" master="0" level="1" curhp="3509" maxhp="3509" energy="80" strength="80" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="25" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="10" len="13"/>
+		<path id="12" len="16"/>
+		<path id="13" len="11"/>
+	</entry>
+	<entry id="2" x="528" y="1364" type="5" master="1" level="1" curhp="3509" maxhp="3509" energy="80" strength="80" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="15" soldier_num_3="0" army_size="25" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="7" len="11"/>
+		<path id="15" len="12"/>
+	</entry>
+	<entry id="3" x="1491" y="430" type="5" master="2" level="1" curhp="3509" maxhp="3509" energy="80" strength="80" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="15" soldier_num_3="0" army_size="25" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="6" len="11"/>
+		<path id="16" len="12"/>
+	</entry>
+	<entry id="4" x="751" y="1012" type="4" master="1" level="3" curhp="1800" maxhp="1800" energy="55" strength="70" vigour="75" occupy="10" soldier_max="500" soldier_num_1="8" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="10" len="14"/>
+		<path id="14" len="14"/>
+		<path id="15" len="14"/>
+	</entry>
+	<entry id="5" x="1136" y="590" type="4" master="2" level="3" curhp="1800" maxhp="1800" energy="55" strength="70" vigour="75" occupy="10" soldier_max="500" soldier_num_1="8" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="10" len="13"/>
+		<path id="11" len="23"/>
+		<path id="16" len="8"/>
+	</entry>
+	<entry id="6" x="1778" y="400" type="2" master="2" level="3" curhp="1800" maxhp="1800" energy="70" strength="60" vigour="85" occupy="5" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="3" len="11"/>
+	</entry>
+	<entry id="7" x="342" y="1486" type="2" master="1" level="3" curhp="1800" maxhp="1800" energy="70" strength="60" vigour="85" occupy="5" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="2" len="11"/>
+	</entry>
+	<entry id="8" x="274" y="139" type="2" master="0" level="3" curhp="1800" maxhp="1800" energy="70" strength="60" vigour="45" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="9" len="10"/>
+	</entry>
+	<entry id="9" x="336" y="369" type="4" master="0" level="3" curhp="1800" maxhp="1800" energy="60" strength="80" vigour="45" occupy="10" soldier_max="500" soldier_num_1="8" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="8" len="10"/>
+		<path id="13" len="9"/>
+	</entry>
+	<entry id="10" x="908" y="754" type="8" master="999" level="1" curhp="500" maxhp="500" energy="100" strength="100" vigour="100" occupy="20" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="1" len="13"/>
+		<path id="4" len="14"/>
+		<path id="5" len="13"/>
+	</entry>
+	<entry id="11" x="1552" y="874" type="4" master="2" level="3" curhp="1800" maxhp="1800" energy="60" strength="80" vigour="65" occupy="5" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="20" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="5" len="23"/>
+	</entry>
+	<entry id="12" x="792" y="264" type="2" master="0" level="3" curhp="1800" maxhp="1800" energy="70" strength="60" vigour="45" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="1" len="16"/>
+	</entry>
+	<entry id="13" x="366" y="584" type="4" master="0" level="3" curhp="1800" maxhp="1800" energy="60" strength="70" vigour="75" occupy="5" soldier_max="500" soldier_num_1="8" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="1" len="11"/>
+		<path id="9" len="9"/>
+	</entry>
+	<entry id="14" x="365" y="1038" type="4" master="1" level="3" curhp="1800" maxhp="1800" energy="80" strength="80" vigour="80" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="25" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="4" len="14"/>
+	</entry>
+	<entry id="15" x="783" y="1259" type="3" master="1" level="3" curhp="800" maxhp="800" energy="45" strength="75" vigour="50" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="2" len="12"/>
+		<path id="4" len="14"/>
+	</entry>
+	<entry id="16" x="1175" y="399" type="3" master="2" level="3" curhp="800" maxhp="800" energy="45" strength="70" vigour="50" occupy="10" soldier_max="500" soldier_num_1="0" soldier_num_2="0" soldier_num_3="0" army_size="-1" variable="0" hero_type_1="0" hero_level_1="1" hero_ai_1="0" hero_type_2="0" hero_level_2="1" hero_ai_2="0" hero_type_3="0" hero_level_3="1" hero_ai_3="0">
+		<path id="3" len="12"/>
+		<path id="5" len="8"/>
+	</entry>
+</LevelEditor>
+<TerrainEditor path="road00107.png">
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1067" y="1386" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1236" y="1333" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1091" y="1151" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1314" y="1044" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1015" y="962" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1216" y="875" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="828" y="1491" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="599" y="1551" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="67" y="1506" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="243" y="1241" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="361" y="833" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="140" y="1058" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="170" y="435" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="22" y="243" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="557" y="378" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="565" y="39" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="898" y="113" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1043" y="264" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1463" y="237" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1849" y="148" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1770" y="670" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1798" y="926" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1650" y="1096" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1657" y="695" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1469" y="620" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1846" y="584" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1834" y="851" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1796" y="1045" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1549" y="1057" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1359" y="939" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1134" y="814" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1148" y="1008" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1202" y="1195" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="923" y="1424" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="660" y="1465" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1066" y="1271" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="390" y="1234" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="588" y="1169" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="528" y="786" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="610" y="845" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="168" y="953" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="156" y="1169" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="114" y="1460" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="234" y="1346" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="253" y="752" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="173" y="849" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="125" y="503" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="107" y="315" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="503" y="448" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="506" y="233" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="984" y="332" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="974" y="485" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="851" y="591" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1227" y="224" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1376" y="296" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1622" y="229" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1653" y="284" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1769" y="216" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1682" y="606" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1755" y="740" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1576" y="654" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1325" y="576" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1745" y="860" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1703" y="1029" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1443" y="997" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1211" y="1084" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1122" y="889" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1328" y="843" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1003" y="1053" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="956" y="1322" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="1190" y="1394" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="778" y="1406" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="774" y="1532" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="314" y="1320" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="518" y="1212" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="508" y="900" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="690" y="854" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="584" y="460" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="494" y="118" z="10"/>
+	<entry name="dilie.png" plist="1" scale="0.3" rotate="0" x="128" y="176" z="10"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="1829" y="850" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="1805" y="924" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.3" rotate="0" x="1750" y="859" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="1655" y="1091" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="1306" y="1046" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="1105" y="1157" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="1224" y="864" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="1019" y="959" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="1534" y="1058" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="1356" y="934" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="1858" y="580" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="1622" y="226" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="254" y="760" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="529" y="791" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="170" y="948" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="361" y="833" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="555" y="382" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.5" rotate="0" x="825" y="1498" z="20"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1845" y="1512" z="87"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1817" y="1598" z="1"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1738" y="1536" z="63"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1895" y="1456" z="158"/>
+	<entry name="huoshan.png" plist="1" scale="1" rotate="0" x="1226" y="926" z="641"/>
+	<entry name="huoshan.png" plist="1" scale="0.6" rotate="0" x="1293" y="994" z="583"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="1102" y="1079" z="521"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="1204" y="1342" z="257"/>
+	<entry name="huoshan.png" plist="1" scale="1" rotate="0" x="1852" y="920" z="695"/>
+	<entry name="huoshan.png" plist="1" scale="0.7" rotate="0" x="1626" y="1057" z="542"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="1205" y="1009" z="590"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="1167" y="1224" z="338"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="1579" y="1113" z="486"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="1767" y="830" z="769"/>
+	<entry name="huoshan.png" plist="1" scale="0.5" rotate="0" x="309" y="810" z="789"/>
+	<entry name="huoshan.png" plist="1" scale="0.9" rotate="0" x="428" y="807" z="792"/>
+	<entry name="huoshan.png" plist="1" scale="0.6" rotate="0" x="375" y="869" z="730"/>
+	<entry name="huoshan.png" plist="1" scale="0.6" rotate="0" x="282" y="1264" z="335"/>
+	<entry name="huoshan.png" plist="1" scale="0.6" rotate="0" x="542" y="346" z="1254"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="1843" y="819" z="843"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="1769" y="906" z="693"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="1372" y="958" z="641"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="1330" y="944" z="655"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="1149" y="1026" z="559"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="1163" y="1174" z="425"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="314" y="911" z="737"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="368" y="764" z="835"/>
+	<entry name="dilie_02.png" plist="1" scale="0.7" rotate="0" x="612" y="366" z="1233"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="1246" y="986" z="20"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="1602" y="1028" z="20"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="1800" y="876" z="20"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="488" y="840" z="20"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="274" y="1238" z="20"/>
+	<entry name="dilie_03.png" plist="1" scale="0.4" rotate="0" x="1762" y="748" z="851"/>
+	<entry name="shitou_10.png" plist="1" scale="0.3" rotate="0" x="1028" y="932" z="668"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="545" y="833" z="767"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="243" y="731" z="869"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="188" y="920" z="680"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="574" y="1204" z="396"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="161" y="519" z="1081"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="454" y="476" z="1124"/>
+	<entry name="shitou_10.png" plist="1" scale="0.5" rotate="0" x="690" y="152" z="1448"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.6" rotate="0" x="562" y="173" z="1404"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="575" y="225" z="1375"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="589" y="157" z="1377"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="500" y="202" z="1398"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.6" rotate="0" x="219" y="848" z="764"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="258" y="889" z="694"/>
+	<entry name="dilie_01.png" plist="1" scale="0.7" rotate="0" x="181" y="830" z="703"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.6" rotate="0" x="1222" y="1053" z="10"/>
+	<entry name="yanjiangpao" animate="true" delay="1.5" interval="0.1" plist="2" scale="1" rotate="0" x="1470" y="1299" z="300"/>
+	<entry name="yanjiangpao" animate="true" delay="1.9" interval="0.1" plist="2" scale="1" rotate="0" x="1698" y="1244" z="355"/>
+	<entry name="yanjiangpao" animate="true" delay="0.5" interval="0.1" plist="2" scale="1" rotate="0" x="1581" y="1367" z="232"/>
+	<entry name="yanjiangpao" animate="true" delay="1" interval="0.1" plist="2" scale="1" rotate="0" x="1538" y="1534" z="65"/>
+	<entry name="yanjiangpao" animate="true" delay="1" interval="0.1" plist="2" scale="1" rotate="0" x="1268" y="1534" z="65"/>
+	<entry name="yanjiangpao" animate="true" delay="1.2" interval="0.1" plist="2" scale="1" rotate="0" x="1422" y="1469" z="130"/>
+	<entry name="yanjiangpao" animate="true" delay="1.5" interval="0.1" plist="2" scale="1" rotate="0" x="43" y="649" z="950"/>
+	<entry name="yanjiangpao" animate="true" delay="1.5" interval="0.1" plist="2" scale="1" rotate="0" x="30" y="1281" z="318"/>
+	<entry name="yanjiangpao" animate="true" delay="1" interval="0.1" plist="2" scale="1" rotate="0" x="40" y="1204" z="395"/>
+	<entry name="yanjiangpao" animate="true" delay="1" interval="0.1" plist="2" scale="0.7" rotate="0" x="1222" y="1062" z="537"/>
+	<entry name="yanjiangpao" animate="true" delay="0.3" interval="0.1" plist="2" scale="0.3" rotate="0" x="1202" y="1055" z="545"/>
+	<entry name="huoshan.png" plist="1" scale="1" rotate="0" x="1060" y="216" z="1383"/>
+	<entry name="huoshan.png" plist="1" scale="1" rotate="0" x="1714" y="214" z="1333"/>
+	<entry name="huoshan.png" plist="1" scale="0.7" rotate="0" x="946" y="268" z="1331"/>
+	<entry name="dilie.png" plist="1" scale="0.6" rotate="0" x="1136" y="202" z="1397"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="951" y="214" z="1385"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="492" y="145" z="1454"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="506" y="321" z="1278"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="185" y="397" z="1202"/>
+	<entry name="shitou_09.png" plist="1" scale="0.4" rotate="0" x="1416" y="960" z="639"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1366" y="1018" z="581"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1374" y="856" z="743"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1376" y="856" z="743"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="626" y="118" z="1482"/>
+	<entry name="shitou_09.png" plist="1" scale="0.8" rotate="0" x="480" y="74" z="1526"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="408" y="34" z="1566"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="118" y="308" z="1292"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="80" y="198" z="1360"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="136" y="262" z="1338"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="142" y="222" z="1378"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="102" y="220" z="1380"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="84" y="308" z="1292"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="176" y="588" z="1011"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="214" y="678" z="921"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="272" y="694" z="905"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="156" y="808" z="791"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="198" y="1062" z="537"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="286" y="1220" z="379"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="382" y="1214" z="385"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="904" y="1462" z="137"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="944" y="1464" z="135"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1664" y="1032" z="567"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="966" y="1406" z="193"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="190" y="1162" z="437"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="650" y="878" z="787"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="782" y="136" z="1464"/>
+	<entry name="shitou_06.png" plist="1" scale="0.9" rotate="0" x="1484" y="210" z="1418"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="1874" y="192" z="1500"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="1682" y="788" z="811"/>
+	<entry name="shitou_09.png" plist="1" scale="0.8" rotate="0" x="1338" y="210" z="1390"/>
+	<entry name="shitou_09.png" plist="1" scale="0.8" rotate="0" x="1122" y="180" z="1420"/>
+	<entry name="shitou_09.png" plist="1" scale="0.8" rotate="0" x="1878" y="860" z="739"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="1126" y="892" z="707"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1288" y="888" z="711"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1660" y="1022" z="577"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="1208" y="1204" z="395"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1232" y="1320" z="279"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="1004" y="1348" z="251"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="906" y="1360" z="239"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="330" y="1236" z="363"/>
+	<entry name="shitou_09.png" plist="1" scale="0.8" rotate="0" x="112" y="1114" z="493"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1008" y="1294" z="305"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1156" y="1436" z="163"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="622" y="1554" z="45"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="710" y="1490" z="109"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="140" y="1430" z="169"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="36" y="1484" z="115"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="1242" y="846" z="783"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="560" y="908" z="781"/>
+	<entry name="shitou_06.png" plist="1" scale="1.3" rotate="0" x="1406" y="316" z="1284"/>
+	<entry name="shitou_06.png" plist="1" scale="1.6" rotate="0" x="1830" y="760" z="937"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="918" y="194" z="1406"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1310" y="270" z="1330"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1380" y="266" z="1334"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1654" y="184" z="1416"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1716" y="702" z="897"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1602" y="656" z="943"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1698" y="1028" z="571"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1756" y="1108" z="575"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1504" y="1116" z="483"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1224" y="1172" z="427"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1096" y="1222" z="377"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1102" y="956" z="643"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="436" y="766" z="833"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="320" y="798" z="801"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="138" y="502" z="1097"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="168" y="478" z="1101"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="74" y="416" z="1183"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="190" y="734" z="865"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="368" y="746" z="853"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="528" y="768" z="831"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="320" y="1212" z="387"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="286" y="1204" z="395"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="222" y="1112" z="473"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="180" y="1106" z="493"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="164" y="1412" z="187"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="850" y="1400" z="199"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1144" y="1422" z="177"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1836" y="1544" z="55"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1800" y="1038" z="513"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1700" y="964" z="635"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1688" y="1004" z="595"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1458" y="1084" z="515"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1494" y="1022" z="577"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1802" y="1528" z="71"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1268" y="1132" z="445"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1166" y="1122" z="477"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1224" y="1286" z="283"/>
+	<entry name="huoshan.png" plist="1" scale="0.9" rotate="0" x="1124" y="1330" z="269"/>
+	<entry name="huoshan.png" plist="1" scale="0.6" rotate="0" x="168" y="580" z="1019"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.5" rotate="0" x="92" y="380" z="1219"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.3" rotate="0" x="1024" y="312" z="1288"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.6" rotate="0" x="1828" y="640" z="975"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="1712" y="620" z="979"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1782" y="596" z="1003"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1750" y="672" z="927"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="1888" y="698" z="901"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1746" y="980" z="619"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1852" y="994" z="605"/>
+	<entry name="shitou_07.png" plist="1" scale="0.5" rotate="0" x="1738" y="932" z="667"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="1770" y="972" z="623"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1540" y="1080" z="519"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="696" y="58" z="1542"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="770" y="56" z="1544"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="560" y="116" z="1484"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="446" y="16" z="1584"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="50" y="104" z="1496"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="-2" y="186" z="1414"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1782" y="52" z="1548"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1784" y="52" z="1548"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1892" y="82" z="1532"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1554" y="178" z="1418"/>
+	<entry name="yangjiangchi.png" plist="1" scale="0.3" rotate="0" x="928" y="542" z="1119"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="846" y="600" z="1085"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="970" y="464" z="1085"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1008" y="524" z="1075"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="840" y="550" z="1049"/>
+	<entry name="shitou_09.png" plist="1" scale="1" rotate="0" x="1002" y="386" z="1087"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="952" y="420" z="1179"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="994" y="436" z="1163"/>
+	<entry name="shitou_09.png" plist="1" scale="0.2" rotate="0" x="956" y="394" z="1205"/>
+	<entry name="shitou_09.png" plist="1" scale="0.2" rotate="0" x="1040" y="358" z="1241"/>
+	<entry name="shitou_09.png" plist="1" scale="0.1" rotate="0" x="972" y="360" z="1239"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1394" y="230" z="1370"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1280" y="236" z="1364"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1280" y="238" z="1362"/>
+	<entry name="shitou_06.png" plist="1" scale="0.9" rotate="0" x="1536" y="270" z="1416"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1638" y="106" z="1494"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="1836" y="224" z="1376"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="904" y="506" z="1093"/>
+	<entry name="dilie.png" plist="1" scale="0.5" rotate="0" x="600" y="790" z="809"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="424" y="1184" z="415"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="522" y="1160" z="439"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="344" y="1208" z="391"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="176" y="1378" z="221"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="62" y="1428" z="171"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="128" y="1524" z="75"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="96" y="1550" z="49"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="152" y="1514" z="85"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1804" y="1520" z="79"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1850" y="1520" z="79"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1838" y="1490" z="109"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1856" y="1474" z="125"/>
+	<entry name="huoshan.png" plist="1" scale="0.7" rotate="0" x="1792" y="1496" z="103"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="1460" y="616" z="983"/>
+	<entry name="shitou_07.png" plist="1" scale="0.5" rotate="0" x="1516" y="656" z="943"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1514" y="610" z="989"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1450" y="590" z="995"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="1870" y="536" z="1063"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1692" y="126" z="1474"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="1758" y="64" z="1536"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1432" y="138" z="1462"/>
+	<entry name="shitou_09.png" plist="1" scale="0.7" rotate="0" x="1640" y="302" z="1298"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1288" y="560" z="1039"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1288" y="562" z="1037"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1168" y="256" z="1344"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1170" y="256" z="1344"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="982" y="162" z="1438"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1036" y="164" z="1436"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="1096" y="164" z="1436"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="876" y="160" z="1440"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="938" y="128" z="1472"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="992" y="126" z="1474"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="844" y="94" z="1506"/>
+	<entry name="shitou_07.png" plist="1" scale="0.9" rotate="0" x="954" y="1052" z="547"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1008" y="1022" z="581"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="938" y="1004" z="595"/>
+	<entry name="shitou_10.png" plist="1" scale="0.2" rotate="0" x="1044" y="1092" z="507"/>
+	<entry name="huoshan.png" plist="1" scale="1.1" rotate="0" x="766" y="1560" z="43"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="866" y="1560" z="39"/>
+	<entry name="shitou_09.png" plist="1" scale="0.9" rotate="0" x="890" y="1514" z="85"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="932" y="1542" z="57"/>
+	<entry name="shitou_09.png" plist="1" scale="0.4" rotate="0" x="770" y="1466" z="133"/>
+	<entry name="shitou_09.png" plist="1" scale="0.4" rotate="0" x="816" y="1456" z="143"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="818" y="1456" z="143"/>
+	<entry name="shitou_09.png" plist="1" scale="0.2" rotate="0" x="802" y="1480" z="119"/>
+	<entry name="huoshan.png" plist="1" scale="1.3" rotate="0" x="502" y="130" z="1504"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="628" y="72" z="1528"/>
+	<entry name="shitou_09.png" plist="1" scale="0.4" rotate="0" x="546" y="74" z="1526"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="590" y="30" z="1570"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="506" y="42" z="1558"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="842" y="32" z="1568"/>
+	<entry name="shitou_07.png" plist="1" scale="0.2" rotate="0" x="702" y="64" z="1536"/>
+	<entry name="shitou_07.png" plist="1" scale="0.3" rotate="0" x="736" y="68" z="1532"/>
+	<entry name="shitou_07.png" plist="1" scale="0.4" rotate="0" x="892" y="78" z="1522"/>
+	<entry name="shitou_09.png" plist="1" scale="0.4" rotate="0" x="1260" y="1220" z="379"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1022" y="1154" z="445"/>
+	<entry name="shitou_09.png" plist="1" scale="0.4" rotate="0" x="1014" y="1072" z="527"/>
+	<entry name="shitou_09.png" plist="1" scale="0.6" rotate="0" x="1102" y="1046" z="553"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="1414" y="994" z="605"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="1374" y="992" z="607"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="1298" y="960" z="639"/>
+	<entry name="shitou_09.png" plist="1" scale="0.5" rotate="0" x="1418" y="918" z="681"/>
+	<entry name="shitou_09.png" plist="1" scale="0.3" rotate="0" x="1172" y="822" z="777"/>
+	<entry name="dilie.png" plist="1" scale="0.4" rotate="0" x="1218" y="804" z="795"/>
+	<entry name="shitou_07.png" plist="1" scale="0.7" rotate="0" x="1114" y="800" z="733"/>
+</TerrainEditor>
+<BlockEditor block_width="32" block_height="32">
+	<entry  x="8" y="4"/>	<entry  x="8" y="5"/>	<entry  x="9" y="5"/>	<entry  x="9" y="6"/>	<entry  x="9" y="7"/>
+	<entry  x="10" y="7"/>	<entry  x="10" y="8"/>	<entry  x="10" y="9"/>	<entry  x="10" y="10"/>	<entry  x="10" y="11"/>
+	<entry  x="10" y="12"/>	<entry  x="10" y="13"/>	<entry  x="10" y="14"/>	<entry  x="10" y="15"/>	<entry  x="10" y="16"/>
+	<entry  x="10" y="45"/>	<entry  x="10" y="46"/>	<entry  x="11" y="16"/>	<entry  x="11" y="17"/>	<entry  x="11" y="18"/>
+	<entry  x="11" y="32"/>	<entry  x="11" y="44"/>	<entry  x="11" y="45"/>	<entry  x="12" y="18"/>	<entry  x="12" y="19"/>
+	<entry  x="12" y="32"/>	<entry  x="12" y="44"/>	<entry  x="13" y="19"/>	<entry  x="13" y="31"/>	<entry  x="13" y="32"/>
+	<entry  x="13" y="43"/>	<entry  x="13" y="44"/>	<entry  x="14" y="19"/>	<entry  x="14" y="31"/>	<entry  x="14" y="43"/>
+	<entry  x="15" y="19"/>	<entry  x="15" y="31"/>	<entry  x="15" y="42"/>	<entry  x="15" y="43"/>	<entry  x="16" y="19"/>
+	<entry  x="16" y="31"/>	<entry  x="16" y="41"/>	<entry  x="16" y="42"/>	<entry  x="17" y="19"/>	<entry  x="17" y="31"/>
+	<entry  x="17" y="41"/>	<entry  x="18" y="19"/>	<entry  x="18" y="31"/>	<entry  x="18" y="40"/>	<entry  x="18" y="41"/>
+	<entry  x="19" y="19"/>	<entry  x="19" y="31"/>	<entry  x="19" y="40"/>	<entry  x="20" y="17"/>	<entry  x="20" y="18"/>
+	<entry  x="20" y="19"/>	<entry  x="20" y="31"/>	<entry  x="20" y="40"/>	<entry  x="21" y="16"/>	<entry  x="21" y="17"/>
+	<entry  x="21" y="19"/>	<entry  x="21" y="20"/>	<entry  x="21" y="31"/>	<entry  x="21" y="40"/>	<entry  x="22" y="15"/>
+	<entry  x="22" y="16"/>	<entry  x="22" y="20"/>	<entry  x="22" y="21"/>	<entry  x="22" y="31"/>	<entry  x="22" y="39"/>
+	<entry  x="22" y="40"/>	<entry  x="23" y="14"/>	<entry  x="23" y="15"/>	<entry  x="23" y="21"/>	<entry  x="23" y="22"/>
+	<entry  x="23" y="29"/>	<entry  x="23" y="30"/>	<entry  x="23" y="31"/>	<entry  x="23" y="32"/>	<entry  x="23" y="33"/>
+	<entry  x="23" y="34"/>	<entry  x="23" y="39"/>	<entry  x="24" y="8"/>	<entry  x="24" y="9"/>	<entry  x="24" y="10"/>
+	<entry  x="24" y="11"/>	<entry  x="24" y="12"/>	<entry  x="24" y="13"/>	<entry  x="24" y="14"/>	<entry  x="24" y="22"/>
+	<entry  x="24" y="23"/>	<entry  x="24" y="29"/>	<entry  x="24" y="34"/>	<entry  x="24" y="35"/>	<entry  x="24" y="39"/>
+	<entry  x="25" y="23"/>	<entry  x="25" y="28"/>	<entry  x="25" y="29"/>	<entry  x="25" y="35"/>	<entry  x="25" y="36"/>
+	<entry  x="25" y="39"/>	<entry  x="26" y="23"/>	<entry  x="26" y="27"/>	<entry  x="26" y="28"/>	<entry  x="26" y="36"/>
+	<entry  x="26" y="37"/>	<entry  x="26" y="38"/>	<entry  x="26" y="39"/>	<entry  x="27" y="23"/>	<entry  x="27" y="26"/>
+	<entry  x="27" y="27"/>	<entry  x="28" y="23"/>	<entry  x="28" y="24"/>	<entry  x="28" y="25"/>	<entry  x="28" y="26"/>
+	<entry  x="29" y="23"/>	<entry  x="30" y="21"/>	<entry  x="30" y="22"/>	<entry  x="30" y="23"/>	<entry  x="31" y="20"/>
+	<entry  x="31" y="21"/>	<entry  x="32" y="20"/>	<entry  x="33" y="18"/>	<entry  x="33" y="19"/>	<entry  x="33" y="20"/>
+	<entry  x="34" y="18"/>	<entry  x="35" y="13"/>	<entry  x="35" y="14"/>	<entry  x="35" y="15"/>	<entry  x="35" y="16"/>
+	<entry  x="35" y="17"/>	<entry  x="35" y="18"/>	<entry  x="36" y="12"/>	<entry  x="36" y="13"/>	<entry  x="36" y="18"/>
+	<entry  x="37" y="12"/>	<entry  x="37" y="18"/>	<entry  x="37" y="19"/>	<entry  x="37" y="20"/>	<entry  x="38" y="12"/>
+	<entry  x="38" y="20"/>	<entry  x="38" y="21"/>	<entry  x="39" y="12"/>	<entry  x="39" y="21"/>	<entry  x="40" y="12"/>
+	<entry  x="40" y="21"/>	<entry  x="41" y="12"/>	<entry  x="41" y="13"/>	<entry  x="41" y="21"/>	<entry  x="41" y="22"/>
+	<entry  x="42" y="13"/>	<entry  x="42" y="22"/>	<entry  x="43" y="13"/>	<entry  x="43" y="22"/>	<entry  x="44" y="13"/>
+	<entry  x="44" y="22"/>	<entry  x="44" y="23"/>	<entry  x="45" y="13"/>	<entry  x="45" y="23"/>	<entry  x="46" y="13"/>
+	<entry  x="46" y="23"/>	<entry  x="46" y="24"/>	<entry  x="47" y="13"/>	<entry  x="47" y="24"/>	<entry  x="47" y="25"/>
+	<entry  x="47" y="26"/>	<entry  x="48" y="13"/>	<entry  x="48" y="26"/>	<entry  x="48" y="27"/>	<entry  x="49" y="13"/>
+	<entry  x="50" y="13"/>	<entry  x="51" y="13"/>	<entry  x="52" y="13"/>	<entry  x="53" y="12"/>	<entry  x="53" y="13"/>
+	<entry  x="54" y="12"/>	<entry  x="55" y="12"/>
+</BlockEditor>
+<MasterEditor>
+	<entry id="0" cheat="1" size="0" size_rand="0" color="2" group="0"/>
+	<entry id="1" cheat="1.34" size="8" size_rand="4" color="0" group="1"/>
+	<entry id="2" cheat="1.34" size="8" size_rand="4" color="3" group="2"/>
+	<entry id="3" cheat="1" size="20" size_rand="20" color="0" group="0"/>
+</MasterEditor>
+</Root>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+	<achievement uid="10" desc="摧毁 %d 座农场。" star1="10" star2="25" star3="75" stone1="10" stone2="20" stone3="40"/>
+	<achievement uid="20" desc="摧毁 %d 座兵营。" star1="10" star2="25" star3="75" stone1="10" stone2="20" stone3="40"/>
+	<achievement uid="30" desc="摧毁 %d 座炮塔。" star1="10" star2="25" star3="75" stone1="15" stone2="30" stone3="60"/>
+
+	<achievement uid="40" desc="升级农场到 %d 级。" star1="5" star2="10" star3="15" stone1="5" stone2="10" stone3="20" />
+	<achievement uid="50" desc="升级兵营到 %d 级。" star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="60" desc="升级箭塔到 %d 级。" star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="70" desc="所有建筑升级到 %d 级。" star1="5" star2="10" star3="15" stone1="30" stone2="90" stone3="180" />
+	
+	<achievement uid="80" desc="强化步兵到 %d 级。" star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="90" desc="强化弓手到 %d 级。" star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="100" desc="强化武士到 %d 级。" star1="5" star2="10" star3="15" stone1="10" stone2="30" stone3="60" />
+	<achievement uid="110" desc="所有士兵强化到 %d 级。" star1="5" star2="10" star3="15" stone1="30" stone2="90" stone3="180" />
+	
+	<achievement uid="120" desc="取得战役 %d 的胜利。" star1="10" star2="20" star3="25" stone1="10" stone2="100" stone3="300" />
+	<achievement uid="130" desc="战役奖励星数累积到 %d 颗。" star1="35" star2="65" star3="85" stone1="15" stone2="200" stone3="600" />
+	<achievement uid="140" desc="获得3星奖励的战役数达到 %d 场。" star1="15" star2="25" star3="30" stone1="100" stone2="300" stone3="800" />
+	<achievement uid="150" desc="成功挑战前 %d 场战役的困难模式。" star1="10" star2="20" star3="27" stone1="150" stone2="400" stone3="1000" />
+	<achievement uid="160" desc="在一场战役中部队规模达到 %d 。" star1="80" star2="110" star3="140" stone1="10" stone2="30" stone3="90" />
+	<achievement uid="170" desc="在一场战役中杀死的敌兵数达到 %d。" star1="100" star2="140" star3="180" stone1="20" stone2="60" stone3="180" />
+	<achievement uid="180" desc="在一场战役中获得的宝石数达到 %d 颗。" star1="20" star2="30" star3="40" stone1="40" stone2="120" stone3="360" />
+</Root>

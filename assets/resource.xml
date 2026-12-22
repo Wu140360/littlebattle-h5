@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<entry png="effect/bullet.png"          plist="effect/bullet.plist"/>
+	<entry png="effect/txfont.png"      	plist="effect/txfont.plist"/>
+	<entry png="effect/rebuilding.png"     	plist="effect/rebuilding.plist"/>
+</Resource>
+

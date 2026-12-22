@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+<!--建筑配置-->
+<space  inner_x_offer="30"  inner_y_offer="30"  outer_x_offer="45"  outer_y_offer="45"  radius="30" click_radius="80"  alert_radius="125" sc="100" />
+<mine  inner_x_offer="40"  inner_y_offer="40"  outer_x_offer="55"  outer_y_offer="55"  radius="30" click_radius="80"  alert_radius="125" need_soldier="10" sc="100" sale="30" droprate="80" dropnum1="1" dropnum2="3"/>
+<arrowtower  inner_x_offer="45"  inner_y_offer="45"  outer_x_offer="60"  outer_y_offer="60" attack_interval="500" attack_def_radius="164"  radius="30" click_radius="80"  alert_radius="125" need_soldier="10"  sc="100" sale="30" droprate="85" dropnum1="5" dropnum2="10"/>
+<barrack inner_x_offer="40"  inner_y_offer="40"  outer_x_offer="55"  outer_y_offer="55" soldier_speed="25" radius="30" click_radius="80"  alert_radius="125" need_soldier="10" sc="100" sale="30" droprate="75" dropnum1="2" dropnum2="4"/> 1
+<castle  inner_x_offer="60"  inner_y_offer="60"  outer_x_offer="60"  outer_y_offer="60"  radius="50" click_radius="80"  alert_radius="125" need_soldier="0" sc="100" droprate="100" dropnum1="5" dropnum2="10"/>
+
+<block  inner_x_offer="50"  inner_y_offer="50"  outer_x_offer="50"  outer_y_offer="50"  radius="30" click_radius="80"  alert_radius="125" sc="100"/>
+<square  inner_x_offer="50"  inner_y_offer="50"  outer_x_offer="50"  outer_y_offer="50"  radius="30" click_radius="80"  alert_radius="125" sc="100"/>
+<gateway  inner_x_offer="50"  inner_y_offer="50"  outer_x_offer="50"  outer_y_offer="50"  radius="30" click_radius="80"  alert_radius="125" sc="100"/>
+<trigger inner_x_offer="50"  inner_y_offer="50"  outer_x_offer="50"  outer_y_offer="50"  radius="30" click_radius="80"  alert_radius="125" sc="100"/>
+<spring inner_x_offer="50"  inner_y_offer="50"  outer_x_offer="50"  outer_y_offer="50"  radius="30" click_radius="80"  alert_radius="125" sc="100"/>
+
+<!--士兵配置--><!--  on_the_attack_count  同时被几个人攻击-->
+<warrior view_radius="70" attack_radius="30" on_the_attack_count="1" attack_Interval="1000" soldier_consume_gold="6"  archer="80" duzi="125"/>
+<archer view_radius="70" attack_radius="55" on_the_attack_count="1" attack_Interval="1500" soldier_consume_gold="9" warrior="100" duzi="60"/>
+<duzi view_radius="70" attack_radius="40" on_the_attack_count="1" attack_Interval="1000" soldier_consume_gold="12" warrior="100" archer="135"/>
+<skull view_radius="70" attack_radius="30" on_the_attack_count="1" attack_Interval="1000" archer="80" duzi="125"/>
+<paladin     view_radius="150" attack_radius="40" attack_Interval="800" skill_interval="60"/>
+<deathhunter view_radius="150" attack_radius="75" attack_Interval="1000" skill_interval="90"/>
+<titan       view_radius="150" attack_radius="40" attack_Interval="1000" skill_interval="60"/>
+<tvastar     view_radius="150" attack_radius="40" attack_Interval="800" skill_interval="40"/>
+<dragon      view_radius="150" attack_radius="100" attack_Interval="1000" skill_interval="50"/>
+<wizard      view_radius="150" attack_radius="90" attack_Interval="1000" skill_interval="40"/>
+</Root>
+
+
+
+
